@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
  "minAppVersionCode": 1,
- "generatedAt": "2026-11-23T03:57:22Z",
+ "generatedAt": "2026-11-30T03:50:39Z",
  "stories": [
-  "news-gemini-tasks-free-india",
-  "howto-english-speaking-practice",
-  "safety-fake-ai-matrimony-profile",
-  "howto-simple-resume",
-  "trend-ai-professional-headshot",
-  "howto-google-ai-mode-hindi",
-  "trend-ai-mini-figurine"
+  "howto-gemini-storybook",
+  "safety-child-photo-ai-trend",
+  "trend-game-poster-look",
+  "howto-ask-photos-find-photo",
+  "howto-short-school-speech",
+  "howto-lens-identify-plant",
+  "howto-youtube-video-summary"
  ],
- "featured": "news-gemini-tasks-free-india",
+ "featured": "howto-gemini-storybook",
  "tasks": [
   {
    "id": "writing",
@@ -128,6 +128,195 @@
   }
  ],
  "items": [
+  {
+   "id": "howto-youtube-video-summary",
+   "type": "howto",
+   "publishAt": "2026-12-07",
+   "reviewBy": "2027-06-07",
+   "tags": [
+    "daily-life",
+    "study"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "gemini"
+   ],
+   "label": "Video gist",
+   "title": "Get the gist of a long YouTube video with Gemini",
+   "hook": "Before you watch a 40-minute video, learn in 5 lines what is in it",
+   "steps": [
+    "Open the video in YouTube, tap \"Share\" and choose \"Copy link\"",
+    "Open the Gemini app and paste the prompt below",
+    "At the end of the prompt, paste the video link in place of the [ ] and send",
+    "Keep asking, for example \"explain the third point a bit more\" or \"where in the video is this said?\"",
+    "It does not work on some videos, and AI can miss a point or get it wrong. If it matters, watch that part of the video yourself"
+   ],
+   "prompt": "Give me a summary of this YouTube video in 5 simple lines. Then list its 3 most useful points separately. Video: [paste the link here]",
+   "example": "Instead of a 30-minute cooking video, a 5-line summary and 3 useful points."
+  },
+  {
+   "id": "howto-lens-identify-plant",
+   "type": "howto",
+   "publishAt": "2026-12-06",
+   "reviewBy": "2027-06-06",
+   "tags": [
+    "photo",
+    "daily-life"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "google-lens"
+   ],
+   "label": "What is this?",
+   "title": "Find out what a plant or object is with Google Lens",
+   "hook": "Point your camera: Lens names a plant, flower, bird or anything you don't recognise",
+   "steps": [
+    "Open the Google app and tap the camera button (Lens) in the search bar",
+    "Point the camera at the plant or object and tap the round button to take a photo",
+    "Its name and similar pictures appear below. Swipe up to see them",
+    "To learn more, add a question in the search bar at the top, like the prompt below",
+    "The name Lens gives is a guess and can be wrong. Never eat a plant, fruit or mushroom just because Lens named it"
+   ],
+   "prompt": "What is this plant called, and how much sun and water does it need?",
+   "example": "Take a photo of a potted plant and get a name like \"money plant\", along with how to care for it.",
+   "privacyNote": "The photo you take is sent to Google. Make sure it does not show anyone's face, an Aadhaar card, a bank paper or a screen with an OTP."
+  },
+  {
+   "id": "howto-short-school-speech",
+   "type": "howto",
+   "publishAt": "2026-12-05",
+   "reviewBy": "2027-06-05",
+   "tags": [
+    "writing",
+    "study"
+   ],
+   "minutes": "5 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Short speech",
+   "title": "Get a short speech written for a school function",
+   "hook": "Annual day or Republic Day: a 2-minute speech, ready to practise",
+   "steps": [
+    "Open Gemini or ChatGPT",
+    "Paste the prompt below and fill the [ ] with the occasion, the length and the class",
+    "Words too hard? Write \"use easier words, so a child can say it without getting stuck\"",
+    "Read the speech aloud and time it with a clock. Too long? Write \"make it 1 minute\"",
+    "Check the dates, names and facts yourself, and add a line or two of your own"
+   ],
+   "prompt": "Write a [2-minute] speech for [Republic Day] at school. The speaker is a student of class [6]. Use simple English and short sentences. Start by greeting everyone and end with one line people will remember.",
+   "example": "A speech in short sentences that starts \"Respected Principal, teachers and my dear friends...\"."
+  },
+  {
+   "id": "howto-ask-photos-find-photo",
+   "type": "howto",
+   "publishAt": "2026-12-04",
+   "reviewBy": "2027-06-04",
+   "tags": [
+    "photo",
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "google-photos"
+   ],
+   "label": "Ask Photos",
+   "title": "Find an old photo by asking, in Google Photos",
+   "hook": "Type \"our rangoli from last Diwali\" and it picks those out of thousands of photos",
+   "steps": [
+    "Open Google Photos and tap \"Search\" at the bottom",
+    "If it offers to turn on \"Ask Photos\", follow the steps on screen. If you see nothing like that, it has not reached your account yet",
+    "Type a question like the prompt below, in your own words",
+    "Wrong photos? Add a little more: the place, the month or who was with you",
+    "It only looks through photos that are backed up. AI sometimes shows the wrong photo, so look and make sure yourself"
+   ],
+   "prompt": "Show me the photos of the rangoli we made at home last Diwali",
+   "example": "Instead of scrolling through hundreds of photos, one question brings up the three or four rangoli photos from last Diwali.",
+   "privacyNote": "When Ask Photos is on, Google's AI looks at the photos in your gallery to answer you. People at Google may review the questions you type, so don't write an Aadhaar number, bank details or an OTP in a question. You can turn it off any time in Photos settings > Preferences > Gemini features in Photos."
+  },
+  {
+   "id": "trend-game-poster-look",
+   "type": "trend",
+   "publishAt": "2026-12-03",
+   "reviewBy": "2026-12-31",
+   "tags": [
+    "photo"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Game poster",
+   "title": "The trend of turning your photo into a video-game poster",
+   "hook": "With the new GTA 6 game in the news, people are posting themselves as game heroes",
+   "steps": [
+    "Open the Gemini or ChatGPT app",
+    "Tap + and add one clear photo of yourself, facing the camera, with no sunglasses or hard shadows",
+    "Paste the prompt below",
+    "To change something, write for example \"make it a city at night with neon lights\" or \"keep my face exactly like the photo\"",
+    "The free plan has a daily limit. And take care: don't open \"GTA 6 download\" links for phones, because this game has not come out for phones at all"
+   ],
+   "prompt": "Turn the person in this photo into the hero on a video-game poster. Use a hand-painted look with bold black outlines and bright colours. Behind them show a seaside city, palm trees and a sunset. Keep the face, hair and skin tone the same as in the photo. Do not add any weapons, text, brand names or logos.",
+   "example": "A painted-looking picture of you in front of palm trees and a sunset, like the cover of a game.",
+   "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Don't upload photos to unknown \"AI filter\" links: use only well-known apps like Gemini or ChatGPT."
+  },
+  {
+   "id": "safety-child-photo-ai-trend",
+   "type": "safety",
+   "publishAt": "2026-12-02",
+   "reviewBy": "2027-06-02",
+   "tags": [
+    "safety",
+    "photo"
+   ],
+   "minutes": "3 min",
+   "label": "Child photos",
+   "title": "Pause before putting your child's photo into an AI trend",
+   "hook": "Sirsa police warn: photos put into unknown AI apps can be misused",
+   "whatsHappening": "On 15 November 2026, police in Sirsa, Haryana, asked people not to put their own or their **children's photos** into unfamiliar AI apps. In trends like retro portraits and cartoon-style pictures, people upload photos without a second thought. Police say fraudsters can use such photos, and videos left on social media, to make fake profiles, altered videos and cloned voices, and then blackmail or cheat people.",
+   "howToSpot": [
+    "You have never heard of the app or website before, or its link came on WhatsApp",
+    "The photo shows your child's school uniform, badge, school bus or your house number",
+    "The app wants more than one photo: your whole gallery, your contacts or your phone number",
+    "Your social media account is \"Public\", so anyone can see and save your child's photos"
+   ],
+   "whatToDo": [
+    "If you want to try a trend, try it with your own photo, not your child's",
+    "Send children's photos only to family and people you trust, and keep your account **Private**",
+    "Remove unknown AI apps you installed earlier, and delete the account you made in them too",
+    "If you see a photo being misused or someone threatens you, don't pay. Keep screenshots and call 1930 or report on cybercrime.gov.in"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-gemini-storybook",
+   "type": "howto",
+   "publishAt": "2026-12-01",
+   "reviewBy": "2027-06-01",
+   "tags": [
+    "daily-life",
+    "study"
+   ],
+   "minutes": "5 min",
+   "toolIds": [
+    "gemini"
+   ],
+   "label": "Storybook",
+   "title": "Get Gemini to make a picture story for your child",
+   "hook": "Say what the story is about and Gemini makes a 10-page book with pictures",
+   "steps": [
+    "Open the Gemini app. This feature (Storybook) works on an adult's Google account, 18 or older",
+    "Paste the prompt below and fill the [ ] with your child's age, the hero and the lesson",
+    "Wait a minute or two. A 10-page book opens, with a picture on every page",
+    "If the book shows a read-aloud button, tap it. Not every language has it; if you don't see one, read it out yourself",
+    "To change it, write \"make the story funnier\" or \"make the pictures look like a cartoon\". Read it once yourself before you share it with your child"
+   ],
+   "prompt": "Create a storybook in simple English for a [5]-year-old. It is about [a little elephant] who [is afraid of the dark]. End with the lesson that [being brave makes a fear smaller]. Use very easy words and colourful cartoon-style pictures.",
+   "example": "A 10-page book like \"The Little Elephant and the Firefly\": two or three easy lines and one colourful picture on each page.",
+   "privacyNote": "Don't put your child's full name, school or home address in the story; a pet name is enough. You don't need to add any photo for this. If you share the book's link, anyone who has the link can open it."
+  },
   {
    "id": "trend-ai-mini-figurine",
    "type": "trend",
