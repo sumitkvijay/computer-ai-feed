@@ -1,0 +1,44 @@
+{
+ "id": "howto-gemini-storybook",
+ "type": "howto",
+ "publishAt": "2026-12-01",
+ "reviewBy": "2027-06-01",
+ "tags": [
+  "daily-life",
+  "study"
+ ],
+ "minutes": "5 min",
+ "toolIds": [
+  "gemini"
+ ],
+ "hi": {
+  "label": "कहानी की किताब",
+  "title": "Gemini से बच्चे के लिए तस्वीरों वाली कहानी बनवाएँ",
+  "hook": "बस बताइए कहानी किस बारे में हो। Gemini 10 पन्नों की रंगीन किताब बना देता है",
+  "steps": [
+   "Gemini ऐप खोलें। यह फ़ीचर (Storybook) बड़ों के Google खाते पर चलता है, यानी 18 साल से ऊपर",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और [ ] में बच्चे की उम्र, कहानी का हीरो और सीख भरें",
+   "एक-दो मिनट रुकें। 10 पन्नों की किताब खुलेगी, हर पन्ने पर एक तस्वीर के साथ",
+   "किताब में पढ़कर सुनाने का बटन दिखे तो उसे दबाएँ। यह हर भाषा में नहीं आता; न दिखे तो ख़ुद पढ़कर सुनाएँ",
+   "कुछ बदलना हो तो लिखें \"कहानी और मज़ेदार करो\" या \"तस्वीरें कार्टून जैसी करो\"। बच्चे को सुनाने से पहले एक बार ख़ुद पढ़ लें"
+  ],
+  "prompt": "एक storybook बनाओ, हिंदी में, [5] साल के बच्चे के लिए। कहानी [एक छोटे हाथी] की हो जिसे [अँधेरे से डर लगता है]। आख़िर में यह सीख मिले कि [हिम्मत करने से डर छोटा हो जाता है]। भाषा बहुत आसान हो और तस्वीरें रंगीन कार्टून जैसी हों।",
+  "example": "\"नन्हा हाथी और जुगनू\" जैसी 10 पन्नों की किताब: हर पन्ने पर दो-तीन आसान लाइनें और एक रंगीन तस्वीर।",
+  "privacyNote": "कहानी में बच्चे का पूरा नाम, स्कूल या घर का पता न लिखें; घर में बुलाने वाला नाम काफ़ी है। इसके लिए कोई फ़ोटो डालना ज़रूरी नहीं है। किताब का लिंक शेयर करेंगे तो जिसके पास लिंक है, वह उसे खोल सकता है।"
+ },
+ "en": {
+  "label": "Storybook",
+  "title": "Get Gemini to make a picture story for your child",
+  "hook": "Say what the story is about and Gemini makes a 10-page book with pictures",
+  "steps": [
+   "Open the Gemini app. This feature (Storybook) works on an adult's Google account, 18 or older",
+   "Paste the prompt below and fill the [ ] with your child's age, the hero and the lesson",
+   "Wait a minute or two. A 10-page book opens, with a picture on every page",
+   "If the book shows a read-aloud button, tap it. Not every language has it; if you don't see one, read it out yourself",
+   "To change it, write \"make the story funnier\" or \"make the pictures look like a cartoon\". Read it once yourself before you share it with your child"
+  ],
+  "prompt": "Create a storybook in simple English for a [5]-year-old. It is about [a little elephant] who [is afraid of the dark]. End with the lesson that [being brave makes a fear smaller]. Use very easy words and colourful cartoon-style pictures.",
+  "example": "A 10-page book like \"The Little Elephant and the Firefly\": two or three easy lines and one colourful picture on each page.",
+  "privacyNote": "Don't put your child's full name, school or home address in the story; a pet name is enough. You don't need to add any photo for this. If you share the book's link, anyone who has the link can open it."
+ }
+}

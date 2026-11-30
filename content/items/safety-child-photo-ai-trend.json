@@ -1,0 +1,49 @@
+{
+ "id": "safety-child-photo-ai-trend",
+ "type": "safety",
+ "publishAt": "2026-12-02",
+ "reviewBy": "2027-06-02",
+ "tags": [
+  "safety",
+  "photo"
+ ],
+ "minutes": "3 min",
+ "hi": {
+  "label": "बच्चे की फ़ोटो",
+  "title": "बच्चों की फ़ोटो AI ट्रेंड में डालने से पहले रुकें",
+  "hook": "सिरसा पुलिस की चेतावनी: अनजान AI ऐप में डाली फ़ोटो का ग़लत इस्तेमाल हो सकता है",
+  "whatsHappening": "15 नवंबर 2026 को हरियाणा के सिरसा में पुलिस ने लोगों से कहा कि अपनी और **बच्चों की फ़ोटो** अनजान AI ऐप में न डालें। रेट्रो फ़ोटो और कार्टून जैसी तस्वीर वाले ट्रेंड में लोग बिना सोचे फ़ोटो डाल देते हैं। पुलिस के मुताबिक़ ठग ऐसी फ़ोटो और सोशल मीडिया पर पड़े वीडियो से नकली प्रोफ़ाइल, छेड़छाड़ किए हुए वीडियो और नकली आवाज़ बना सकते हैं, और फिर ब्लैकमेल या ठगी कर सकते हैं।",
+  "howToSpot": [
+   "ऐप या वेबसाइट का नाम आपने पहली बार सुना है, या उसका लिंक WhatsApp पर आया है",
+   "फ़ोटो में बच्चे की स्कूल ड्रेस, बैज, स्कूल बस या घर का नंबर दिख रहा है",
+   "ऐप सिर्फ़ एक फ़ोटो नहीं, पूरी गैलरी, कॉन्टैक्ट या फ़ोन नंबर माँग रहा है",
+   "आपका सोशल मीडिया खाता \"Public\" है, यानी बच्चे की फ़ोटो कोई भी देख और सेव कर सकता है"
+  ],
+  "whatToDo": [
+   "ट्रेंड आज़माना हो तो अपनी फ़ोटो से आज़माएँ, बच्चे की फ़ोटो से नहीं",
+   "बच्चों की फ़ोटो सिर्फ़ परिवार और भरोसे के लोगों को भेजें, और अपना खाता **Private** रखें",
+   "जो अनजान AI ऐप आपने पहले डाले थे, उन्हें फ़ोन से हटा दें और उनमें बना खाता भी मिटा दें",
+   "फ़ोटो का ग़लत इस्तेमाल दिखे या कोई धमकाए, तो पैसे न दें। स्क्रीनशॉट रखें और 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "Child photos",
+  "title": "Pause before putting your child's photo into an AI trend",
+  "hook": "Sirsa police warn: photos put into unknown AI apps can be misused",
+  "whatsHappening": "On 15 November 2026, police in Sirsa, Haryana, asked people not to put their own or their **children's photos** into unfamiliar AI apps. In trends like retro portraits and cartoon-style pictures, people upload photos without a second thought. Police say fraudsters can use such photos, and videos left on social media, to make fake profiles, altered videos and cloned voices, and then blackmail or cheat people.",
+  "howToSpot": [
+   "You have never heard of the app or website before, or its link came on WhatsApp",
+   "The photo shows your child's school uniform, badge, school bus or your house number",
+   "The app wants more than one photo: your whole gallery, your contacts or your phone number",
+   "Your social media account is \"Public\", so anyone can see and save your child's photos"
+  ],
+  "whatToDo": [
+   "If you want to try a trend, try it with your own photo, not your child's",
+   "Send children's photos only to family and people you trust, and keep your account **Private**",
+   "Remove unknown AI apps you installed earlier, and delete the account you made in them too",
+   "If you see a photo being misused or someone threatens you, don't pay. Keep screenshots and call 1930 or report on cybercrime.gov.in"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}

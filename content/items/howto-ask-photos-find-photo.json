@@ -1,0 +1,44 @@
+{
+ "id": "howto-ask-photos-find-photo",
+ "type": "howto",
+ "publishAt": "2026-12-04",
+ "reviewBy": "2027-06-04",
+ "tags": [
+  "photo",
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "google-photos"
+ ],
+ "hi": {
+  "label": "फ़ोटो से पूछें",
+  "title": "Google Photos से पूछकर पुरानी फ़ोटो ढूँढें",
+  "hook": "\"पिछली दिवाली की रंगोली\" लिखिए, हज़ारों फ़ोटो में से वही निकल आएगी",
+  "steps": [
+   "Google Photos खोलें और नीचे \"Search\" दबाएँ",
+   "\"Ask Photos\" चालू करने को कहे तो स्क्रीन पर लिखे क़दम पूरे करें। ऐसा कुछ न दिखे तो यह आपके खाते पर अभी नहीं आया है",
+   "नीचे वाले प्रॉम्प्ट जैसा सवाल अपने शब्दों में लिखें",
+   "सही फ़ोटो न मिले तो थोड़ा और बताएँ: कौन-सी जगह थी, कौन-सा महीना था या साथ में कौन था",
+   "यह सिर्फ़ उन्हीं फ़ोटो में ढूँढता है जिनका बैकअप चालू है। AI कभी ग़लत फ़ोटो भी दिखा देता है, इसलिए ख़ुद देखकर पक्का करें"
+  ],
+  "prompt": "पिछली दिवाली पर घर में बनी रंगोली की फ़ोटो दिखाओ",
+  "example": "सैकड़ों फ़ोटो ऊपर-नीचे करने की जगह, एक सवाल पर पिछली दिवाली की रंगोली वाली तीन-चार फ़ोटो सामने आ जाती हैं।",
+  "privacyNote": "Ask Photos चालू करने पर Google का AI आपकी गैलरी की फ़ोटो देखकर जवाब देता है। आपके लिखे सवाल सुधार के लिए Google के लोग देख सकते हैं, इसलिए सवाल में आधार नंबर, बैंक की जानकारी या OTP न लिखें। इसे Photos settings > Preferences > Gemini features in Photos से कभी भी बंद कर सकते हैं।"
+ },
+ "en": {
+  "label": "Ask Photos",
+  "title": "Find an old photo by asking, in Google Photos",
+  "hook": "Type \"our rangoli from last Diwali\" and it picks those out of thousands of photos",
+  "steps": [
+   "Open Google Photos and tap \"Search\" at the bottom",
+   "If it offers to turn on \"Ask Photos\", follow the steps on screen. If you see nothing like that, it has not reached your account yet",
+   "Type a question like the prompt below, in your own words",
+   "Wrong photos? Add a little more: the place, the month or who was with you",
+   "It only looks through photos that are backed up. AI sometimes shows the wrong photo, so look and make sure yourself"
+  ],
+  "prompt": "Show me the photos of the rangoli we made at home last Diwali",
+  "example": "Instead of scrolling through hundreds of photos, one question brings up the three or four rangoli photos from last Diwali.",
+  "privacyNote": "When Ask Photos is on, Google's AI looks at the photos in your gallery to answer you. People at Google may review the questions you type, so don't write an Aadhaar number, bank details or an OTP in a question. You can turn it off any time in Photos settings > Preferences > Gemini features in Photos."
+ }
+}
