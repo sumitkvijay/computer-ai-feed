@@ -1,0 +1,43 @@
+{
+ "id": "howto-short-school-speech",
+ "type": "howto",
+ "publishAt": "2026-12-05",
+ "reviewBy": "2027-06-05",
+ "tags": [
+  "writing",
+  "study"
+ ],
+ "minutes": "5 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "छोटा भाषण",
+  "title": "स्कूल के कार्यक्रम के लिए छोटा भाषण लिखवाएँ",
+  "hook": "वार्षिक उत्सव हो या 26 जनवरी: 2 मिनट का भाषण तैयार, बस याद करना बाक़ी",
+  "steps": [
+   "Gemini या ChatGPT खोलें",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और [ ] में मौक़ा, समय और कक्षा भरें",
+   "शब्द मुश्किल लगें तो लिखें \"और आसान शब्द रखो, ताकि बच्चा बिना अटके बोल सके\"",
+   "भाषण ज़ोर से पढ़कर घड़ी से समय नापें। लंबा लगे तो लिखें \"इसे 1 मिनट का कर दो\"",
+   "तारीख़, नाम और बताई गई बातें ख़ुद जाँच लें, और अपनी तरफ़ से एक-दो लाइन ज़रूर जोड़ें"
+  ],
+  "prompt": "[गणतंत्र दिवस] पर स्कूल में बोलने के लिए [2 मिनट] का भाषण लिखो। बोलने वाला कक्षा [6] का बच्चा है। सरल हिंदी में, छोटे वाक्यों में लिखो। शुरुआत में सबको नमस्ते हो और आख़िर में एक याद रहने वाली लाइन हो।",
+  "example": "\"आदरणीय प्रधानाचार्य जी, शिक्षकगण और मेरे प्यारे साथियो...\" से शुरू होने वाला, छोटे वाक्यों का भाषण।"
+ },
+ "en": {
+  "label": "Short speech",
+  "title": "Get a short speech written for a school function",
+  "hook": "Annual day or Republic Day: a 2-minute speech, ready to practise",
+  "steps": [
+   "Open Gemini or ChatGPT",
+   "Paste the prompt below and fill the [ ] with the occasion, the length and the class",
+   "Words too hard? Write \"use easier words, so a child can say it without getting stuck\"",
+   "Read the speech aloud and time it with a clock. Too long? Write \"make it 1 minute\"",
+   "Check the dates, names and facts yourself, and add a line or two of your own"
+  ],
+  "prompt": "Write a [2-minute] speech for [Republic Day] at school. The speaker is a student of class [6]. Use simple English and short sentences. Start by greeting everyone and end with one line people will remember.",
+  "example": "A speech in short sentences that starts \"Respected Principal, teachers and my dear friends...\"."
+ }
+}

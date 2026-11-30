@@ -1,0 +1,44 @@
+{
+ "id": "howto-lens-identify-plant",
+ "type": "howto",
+ "publishAt": "2026-12-06",
+ "reviewBy": "2027-06-06",
+ "tags": [
+  "photo",
+  "daily-life"
+ ],
+ "minutes": "2 min",
+ "toolIds": [
+  "google-lens"
+ ],
+ "hi": {
+  "label": "यह क्या है?",
+  "title": "Google Lens से जानें यह कौन-सा पौधा या चीज़ है",
+  "hook": "कैमरा दिखाइए: Lens पौधे, फूल, पक्षी या किसी अनजान चीज़ का नाम बता देता है",
+  "steps": [
+   "Google ऐप खोलें और सर्च बार में कैमरे वाला बटन (Lens) दबाएँ",
+   "कैमरा उस पौधे या चीज़ की तरफ़ करें और नीचे का गोल बटन दबाकर फ़ोटो लें",
+   "नीचे उसका नाम और मिलती-जुलती तस्वीरें आएँगी। ऊपर खिसकाकर देखें",
+   "और जानना हो तो ऊपर सर्च बार में सवाल जोड़ें, जैसे नीचे वाला प्रॉम्प्ट",
+   "Lens का बताया नाम एक अंदाज़ा है, ग़लत भी हो सकता है। सिर्फ़ Lens के भरोसे कोई पौधा, फल या मशरूम न खाएँ"
+  ],
+  "prompt": "इस पौधे का नाम क्या है और इसे कितनी धूप और पानी चाहिए?",
+  "example": "गमले के पौधे की फ़ोटो लेते ही \"मनी प्लांट\" जैसा नाम, और साथ में उसकी देखभाल की जानकारी।",
+  "privacyNote": "आपकी ली हुई फ़ोटो Google तक जाती है। ध्यान रखें कि फ़ोटो में किसी का चेहरा, आधार, बैंक का कागज़ या OTP वाली स्क्रीन न आए।"
+ },
+ "en": {
+  "label": "What is this?",
+  "title": "Find out what a plant or object is with Google Lens",
+  "hook": "Point your camera: Lens names a plant, flower, bird or anything you don't recognise",
+  "steps": [
+   "Open the Google app and tap the camera button (Lens) in the search bar",
+   "Point the camera at the plant or object and tap the round button to take a photo",
+   "Its name and similar pictures appear below. Swipe up to see them",
+   "To learn more, add a question in the search bar at the top, like the prompt below",
+   "The name Lens gives is a guess and can be wrong. Never eat a plant, fruit or mushroom just because Lens named it"
+  ],
+  "prompt": "What is this plant called, and how much sun and water does it need?",
+  "example": "Take a photo of a potted plant and get a name like \"money plant\", along with how to care for it.",
+  "privacyNote": "The photo you take is sent to Google. Make sure it does not show anyone's face, an Aadhaar card, a bank paper or a screen with an OTP."
+ }
+}

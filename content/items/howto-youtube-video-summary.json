@@ -1,0 +1,42 @@
+{
+ "id": "howto-youtube-video-summary",
+ "type": "howto",
+ "publishAt": "2026-12-07",
+ "reviewBy": "2027-06-07",
+ "tags": [
+  "daily-life",
+  "study"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "gemini"
+ ],
+ "hi": {
+  "label": "वीडियो का सार",
+  "title": "लंबे YouTube वीडियो का सार Gemini से निकलवाएँ",
+  "hook": "40 मिनट का वीडियो देखने से पहले 5 लाइन में जान लें कि उसमें क्या है",
+  "steps": [
+   "YouTube में वीडियो खोलें, \"Share\" दबाएँ और \"Copy link\" चुनें",
+   "Gemini ऐप खोलें और नीचे वाला प्रॉम्प्ट चिपकाएँ",
+   "प्रॉम्प्ट के आख़िर में [ ] की जगह वीडियो का लिंक चिपकाकर भेज दें",
+   "आगे पूछते रहें, जैसे \"तीसरी बात थोड़ा और समझाओ\" या \"यह बात वीडियो में कहाँ कही गई है?\"",
+   "कुछ वीडियो पर यह नहीं चलता, और AI कोई बात छोड़ या ग़लत बता सकता है। ज़रूरी बात हो तो वीडियो का वह हिस्सा ख़ुद देख लें"
+  ],
+  "prompt": "इस YouTube वीडियो का सार सरल हिंदी में 5 लाइन में बताओ। फिर इसकी 3 सबसे काम की बातें अलग से लिखो। वीडियो: [यहाँ लिंक चिपकाएँ]",
+  "example": "खाना बनाने के 30 मिनट के वीडियो की जगह 5 लाइन का सार, और साथ में 3 काम की बातें।"
+ },
+ "en": {
+  "label": "Video gist",
+  "title": "Get the gist of a long YouTube video with Gemini",
+  "hook": "Before you watch a 40-minute video, learn in 5 lines what is in it",
+  "steps": [
+   "Open the video in YouTube, tap \"Share\" and choose \"Copy link\"",
+   "Open the Gemini app and paste the prompt below",
+   "At the end of the prompt, paste the video link in place of the [ ] and send",
+   "Keep asking, for example \"explain the third point a bit more\" or \"where in the video is this said?\"",
+   "It does not work on some videos, and AI can miss a point or get it wrong. If it matters, watch that part of the video yourself"
+  ],
+  "prompt": "Give me a summary of this YouTube video in 5 simple lines. Then list its 3 most useful points separately. Video: [paste the link here]",
+  "example": "Instead of a 30-minute cooking video, a 5-line summary and 3 useful points."
+ }
+}
