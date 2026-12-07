@@ -1,0 +1,44 @@
+{
+ "id": "howto-voice-typing-hindi",
+ "type": "howto",
+ "publishAt": "2026-12-10",
+ "reviewBy": "2027-06-10",
+ "tags": [
+  "writing",
+  "daily-life"
+ ],
+ "minutes": "2 min",
+ "toolIds": [
+  "gboard"
+ ],
+ "hi": {
+  "label": "बोलकर लिखें",
+  "title": "टाइप करना मुश्किल लगे तो बोलकर लिखें",
+  "hook": "कीबोर्ड का माइक दबाइए और हिंदी में बोलिए, फ़ोन ख़ुद लिखता जाएगा",
+  "steps": [
+   "WhatsApp या कोई भी ऐप खोलें और लिखने वाली जगह पर दबाएँ, ताकि कीबोर्ड खुल जाए",
+   "कीबोर्ड की ऊपर वाली पट्टी में **माइक** का निशान दबाएँ। पहली बार पूछे तो माइक्रोफ़ोन की इजाज़त दें",
+   "हिंदी में लिखवाना हो तो पहले कीबोर्ड हिंदी में करें: स्पेस वाला लंबा बटन दबाए रखें और हिंदी चुनें। हिंदी न मिले तो कीबोर्ड की Settings > Languages में जोड़ लें",
+   "अब साफ़ और आराम से बोलें, जैसे नीचे वाला वाक्य",
+   "भेजने से पहले एक बार पढ़ लें। नाम, पता और रक़म अक्सर ग़लत लिखे जाते हैं; उन्हें हाथ से ठीक करें"
+  ],
+  "prompt": "नमस्ते भैया, मैं कल सुबह दस बजे तक दुकान पहुँच जाऊँगा। आप सामान तैयार रखिएगा।",
+  "example": "जिन्हें हिंदी के अक्षर ढूँढने में देर लगती है, वे लंबा मैसेज भी आधे मिनट में बोलकर लिख लेते हैं।",
+  "privacyNote": "बोलकर लिखते समय आपकी आवाज़ शब्दों में बदलने के लिए Google तक जा सकती है। भीड़ में OTP, PIN या बैंक की जानकारी बोलकर न लिखें; आसपास वाले सुन सकते हैं।"
+ },
+ "en": {
+  "label": "Voice typing",
+  "title": "Finding typing hard? Speak and let the phone write",
+  "hook": "Tap the mic on your keyboard and talk in Hindi or English. The phone types it for you",
+  "steps": [
+   "Open WhatsApp or any app and tap where you write, so the keyboard comes up",
+   "Tap the **mic** icon in the top row of the keyboard. The first time, allow the microphone when asked",
+   "For Hindi, switch the keyboard to Hindi first: press and hold the long space bar and pick Hindi. If Hindi isn't listed, add it under the keyboard's Settings > Languages",
+   "Now speak clearly and without hurrying, like the sentence below",
+   "Read it once before you send. Names, addresses and amounts often come out wrong; correct those by hand"
+  ],
+  "prompt": "Hello, I will reach the shop by ten tomorrow morning. Please keep the goods ready.",
+  "example": "People who take a long time hunting for letters can speak a long message and have it typed in half a minute.",
+  "privacyNote": "When you type by voice, what you say may go to Google to be turned into words. Don't speak an OTP, PIN or bank details aloud in a crowd; people nearby can hear."
+ }
+}

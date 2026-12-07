@@ -1,0 +1,41 @@
+{
+ "id": "howto-gift-ideas-budget",
+ "type": "howto",
+ "publishAt": "2026-12-13",
+ "reviewBy": "2027-06-13",
+ "tags": [
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt",
+  "meta-ai"
+ ],
+ "hi": {
+  "label": "तोहफ़ा चुनें",
+  "title": "कम बजट में अच्छा तोहफ़ा क्या दें, AI से पूछें",
+  "hook": "दफ़्तर का सीक्रेट सैंटा हो या भतीजी का जन्मदिन, बजट बताइए और दस आइडिया लीजिए",
+  "steps": [
+   "Gemini, ChatGPT या WhatsApp में Meta AI खोलें",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और उम्र, पसंद और बजट अपने हिसाब से भरें",
+   "जो आइडिया पसंद आएँ, उन पर आगे पूछें, जैसे \"इनमें से कौन-सा घर पर ख़ुद बनाया जा सकता है?\"",
+   "AI के बताए दाम सिर्फ़ अंदाज़ा हैं। ख़रीदने से पहले दुकान या ऐप पर असली दाम ख़ुद देख लें"
+  ],
+  "prompt": "मुझे [दफ़्तर के साथी] के लिए तोहफ़ा लेना है। उम्र करीब [30] साल है और उन्हें [चाय और किताबें] पसंद हैं। मेरा बजट [₹300] तक है। ऐसे 10 तोहफ़ों के आइडिया दो जो भारत में आसानी से मिल जाएँ। हर आइडिया के साथ एक लाइन में बताओ कि वह क्यों अच्छा रहेगा। सरल हिंदी में लिखो।",
+  "example": "\"मसाला चाय का छोटा डिब्बा और एक अच्छा कप\" या \"हाथ से लिखे कार्ड के साथ एक डायरी\" जैसे सीधे, जेब के हिसाब के सुझाव।"
+ },
+ "en": {
+  "label": "Gift ideas",
+  "title": "Ask AI what gift to give on a small budget",
+  "hook": "Office Secret Santa or a niece's birthday: name your budget and get ten ideas",
+  "steps": [
+   "Open Gemini, ChatGPT or Meta AI in WhatsApp",
+   "Paste the prompt below and fill in the age, likes and budget to suit you",
+   "Ask more about the ideas you like, such as \"Which of these can I make at home myself?\"",
+   "Prices the AI mentions are only guesses. Check the real price yourself at the shop or in the app before you buy"
+  ],
+  "prompt": "I need to buy a gift for [a colleague at work]. They are about [30] years old and like [tea and books]. My budget is up to [₹300]. Give me 10 gift ideas that are easy to find in India. With each idea, say in one line why it would suit them. Write in simple English.",
+  "example": "Plain, pocket-friendly suggestions such as \"a small tin of masala tea with a nice cup\" or \"a diary with a handwritten card\"."
+ }
+}
