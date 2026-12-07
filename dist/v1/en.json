@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
  "minAppVersionCode": 1,
- "generatedAt": "2026-11-30T03:50:39Z",
+ "generatedAt": "2026-12-07T03:38:12Z",
  "stories": [
-  "howto-gemini-storybook",
-  "safety-child-photo-ai-trend",
-  "trend-game-poster-look",
-  "howto-ask-photos-find-photo",
-  "howto-short-school-speech",
-  "howto-lens-identify-plant",
-  "howto-youtube-video-summary"
+  "howto-ask-maps-hindi",
+  "safety-app-file-in-a-hurry",
+  "howto-voice-typing-hindi",
+  "howto-explain-error-message",
+  "trend-christmas-ai-photo",
+  "howto-gift-ideas-budget",
+  "howto-notes-to-audio"
  ],
- "featured": "howto-gemini-storybook",
+ "featured": "howto-ask-maps-hindi",
  "tasks": [
   {
    "id": "writing",
@@ -125,9 +125,225 @@
    "android": "https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox",
    "web": "https://www.google.com/ai",
    "loginNote": "The Google app is already on most Android phones. AI Mode is free and also works in Hindi."
+  },
+  {
+   "id": "google-maps",
+   "name": "Google Maps",
+   "price": "free",
+   "login": "google",
+   "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
+   "web": "https://maps.google.com",
+   "loginNote": "Already on most Android phones, and free. Ask Maps needs a Google sign-in and is reaching people gradually."
+  },
+  {
+   "id": "gboard",
+   "name": "Gboard",
+   "price": "free",
+   "login": "none",
+   "android": "https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin",
+   "loginNote": "Google's keyboard, already on most Android phones. Free, and voice typing works in Hindi too."
+  },
+  {
+   "id": "gemini-notebook",
+   "name": "Gemini Notebook (NotebookLM)",
+   "price": "freemium",
+   "login": "google",
+   "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind",
+   "web": "https://notebooklm.google.com",
+   "loginNote": "Free with a Google account. Free use has daily limits on recordings and questions; paid plans raise them."
   }
  ],
  "items": [
+  {
+   "id": "howto-notes-to-audio",
+   "type": "howto",
+   "publishAt": "2026-12-14",
+   "reviewBy": "2027-06-14",
+   "tags": [
+    "study"
+   ],
+   "minutes": "5 min",
+   "toolIds": [
+    "gemini-notebook"
+   ],
+   "label": "Audio notes",
+   "title": "Turn your study notes into something to listen to",
+   "hook": "Add a chapter PDF and two voices talk you through it like a conversation",
+   "steps": [
+    "Install the **Gemini Notebook** app from the Play Store (it used to be called NotebookLM) and sign in with your Google account",
+    "Make a new notebook and add the chapter PDF, your own notes or the link to a study video on YouTube",
+    "If you want the audio in Hindi, choose Hindi under **Output language** in Settings",
+    "Tap **Audio Overview**. In a few minutes it makes a recording in which two voices discuss the chapter",
+    "After listening, type the prompt below in the chat to test yourself. Answers come only from what you added",
+    "Free use allows only a few recordings a day. AI can slip up, so check dates, formulas and definitions against your book"
+   ],
+   "prompt": "Ask me 5 short questions from this chapter, one at a time. After each answer, tell me whether I am right or wrong, and which part of the chapter has the correct answer.",
+   "example": "A twenty-page history chapter, heard as a ten-minute conversation on the bus, and then revised with five questions.",
+   "privacyNote": "Add only study material. Don't add documents such as Aadhaar, PAN, bank papers, mark sheets or anyone's private letters."
+  },
+  {
+   "id": "howto-gift-ideas-budget",
+   "type": "howto",
+   "publishAt": "2026-12-13",
+   "reviewBy": "2027-06-13",
+   "tags": [
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt",
+    "meta-ai"
+   ],
+   "label": "Gift ideas",
+   "title": "Ask AI what gift to give on a small budget",
+   "hook": "Office Secret Santa or a niece's birthday: name your budget and get ten ideas",
+   "steps": [
+    "Open Gemini, ChatGPT or Meta AI in WhatsApp",
+    "Paste the prompt below and fill in the age, likes and budget to suit you",
+    "Ask more about the ideas you like, such as \"Which of these can I make at home myself?\"",
+    "Prices the AI mentions are only guesses. Check the real price yourself at the shop or in the app before you buy"
+   ],
+   "prompt": "I need to buy a gift for [a colleague at work]. They are about [30] years old and like [tea and books]. My budget is up to [₹300]. Give me 10 gift ideas that are easy to find in India. With each idea, say in one line why it would suit them. Write in simple English.",
+   "example": "Plain, pocket-friendly suggestions such as \"a small tin of masala tea with a nice cup\" or \"a diary with a handwritten card\"."
+  },
+  {
+   "id": "trend-christmas-ai-photo",
+   "type": "trend",
+   "publishAt": "2026-12-12",
+   "reviewBy": "2026-12-27",
+   "tags": [
+    "photo"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Xmas photo",
+   "title": "The trend of turning your photo into a Christmas portrait",
+   "hook": "Red-and-white Christmas portraits were everywhere last December. The prompts are back",
+   "steps": [
+    "Open the Gemini or ChatGPT app",
+    "Tap + and add one clear photo of yourself, facing the camera in good light",
+    "Paste the prompt below",
+    "To change something, write for example \"show snow falling behind me\" or \"keep my face exactly like the photo\"",
+    "The free plan has a daily limit. If no picture comes, try again after a few hours"
+   ],
+   "prompt": "Make a Christmas studio portrait of the person in this photo. Dress them in a red sweater and a red Santa hat. Behind them show a decorated Christmas tree, small warm fairy lights and red-and-white striped decorations. Use soft, warm lighting. Keep the face, hair and skin tone the same as in the photo. Do not add any other people, text or logos.",
+   "example": "A picture of you in a red hat in front of a glowing Christmas tree, as if it was taken in a studio.",
+   "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Don't upload photos to unknown \"free Christmas filter\" links: use only well-known apps like Gemini or ChatGPT."
+  },
+  {
+   "id": "howto-explain-error-message",
+   "type": "howto",
+   "publishAt": "2026-12-11",
+   "reviewBy": "2027-06-11",
+   "tags": [
+    "daily-life",
+    "work"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Error help",
+   "title": "Get AI to explain an error message on your screen",
+   "hook": "Stuck on a confusing message on your computer or phone? Show a photo and ask what to do",
+   "steps": [
+    "Take one clear photo with your phone, or a screenshot, of the screen showing the error (the message that says something went wrong)",
+    "Look at the photo: it should not show a password, OTP, account number or any private paper. If it does, crop that part out",
+    "Open Gemini or ChatGPT, tap + to add the photo and paste the prompt below",
+    "Try the steps one at a time. If a step is unclear, ask: \"Where do I find this button?\"",
+    "If the AI tells you to install new software, delete files or phone a number, ask someone who knows computers first"
+   ],
+   "prompt": "This photo shows an error message on my screen. Tell me in simple English what it means and what I should do to fix it. Give the steps one by one, numbered. I am new to computers.",
+   "example": "A printer kept showing \"Driver is unavailable\". The AI explained what that means and where in Settings to go to fix it.",
+   "privacyNote": "Keep passwords, OTPs, bank and Aadhaar details out of the photo or screenshot. Before uploading a photo of an office computer's screen, check that no private office paper is showing."
+  },
+  {
+   "id": "howto-voice-typing-hindi",
+   "type": "howto",
+   "publishAt": "2026-12-10",
+   "reviewBy": "2027-06-10",
+   "tags": [
+    "writing",
+    "daily-life"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "gboard"
+   ],
+   "label": "Voice typing",
+   "title": "Finding typing hard? Speak and let the phone write",
+   "hook": "Tap the mic on your keyboard and talk in Hindi or English. The phone types it for you",
+   "steps": [
+    "Open WhatsApp or any app and tap where you write, so the keyboard comes up",
+    "Tap the **mic** icon in the top row of the keyboard. The first time, allow the microphone when asked",
+    "For Hindi, switch the keyboard to Hindi first: press and hold the long space bar and pick Hindi. If Hindi isn't listed, add it under the keyboard's Settings > Languages",
+    "Now speak clearly and without hurrying, like the sentence below",
+    "Read it once before you send. Names, addresses and amounts often come out wrong; correct those by hand"
+   ],
+   "prompt": "Hello, I will reach the shop by ten tomorrow morning. Please keep the goods ready.",
+   "example": "People who take a long time hunting for letters can speak a long message and have it typed in half a minute.",
+   "privacyNote": "When you type by voice, what you say may go to Google to be turned into words. Don't speak an OTP, PIN or bank details aloud in a crowd; people nearby can hear."
+  },
+  {
+   "id": "safety-app-file-in-a-hurry",
+   "type": "safety",
+   "publishAt": "2026-12-09",
+   "reviewBy": "2027-06-09",
+   "tags": [
+    "safety",
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "label": "APK file trap",
+   "title": "Sent a file and told \"install this app now\"? Stop",
+   "hook": "J&K Police warn: fraud using cloned voices, fake videos and APK files is growing",
+   "whatsHappening": "On 30 November 2026, Jammu and Kashmir Police warned people that fraudsters now rely on AI-made **fake videos**, **cloned voices** and harmful **APK files**. An APK file is an app that goes onto your phone straight from a file instead of from the Play Store. Police say the fraudsters create a rush so that you act before you check. Once such an app is on your phone, it can get at your messages and OTPs.",
+   "howToSpot": [
+    "A file has come on WhatsApp or SMS with a name ending in **.apk**, even if it is called an invitation, a challan or a bank update",
+    "Someone on the phone keeps saying \"install it right now or your account will be closed\"",
+    "Your phone itself warns that the app comes from an unknown source, and the caller says \"just tap Allow\"",
+    "The voice or video is like a relative's or an officer's, but the number is new and they dodge your questions"
+   ],
+   "whatToDo": [
+    "Don't open such a file. Install apps only from the **Play Store**",
+    "Hang up and call the bank, office or relative yourself on the old number you already know",
+    "If you installed it by mistake, turn off the internet, remove the app, tell your bank and change your UPI PIN and passwords",
+    "If money has gone, call 1930 at once or report it on cybercrime.gov.in"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-ask-maps-hindi",
+   "type": "howto",
+   "publishAt": "2026-12-08",
+   "reviewBy": "2027-06-08",
+   "tags": [
+    "daily-life",
+    "travel"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "google-maps"
+   ],
+   "label": "Ask Maps",
+   "title": "Ask Google Maps in Hindi where to go and how",
+   "hook": "Ask in full, like \"a veg restaurant with a kids' play area\", and Maps suggests places",
+   "steps": [
+    "Open Google Maps and tap the **Ask Maps** button near the search bar at the top. If it's missing, update Maps from the Play Store. It is reaching people gradually",
+    "Type a question like the prompt below in Hindi or English, or tap the mic and say it",
+    "Tap any place in the answer. Its rating, reviews and the route to it open right there",
+    "Ask a follow-up if you need one, such as \"Which of these is easiest to park near?\"",
+    "Opening hours and how busy a place is can be out of date. If it's a long way, phone the place before you leave"
+   ],
+   "prompt": "I want to take my family out for dinner this evening. Suggest a vegetarian restaurant within 5 km of me that has a play area for children, is quiet enough to sit and talk, and is not too expensive.",
+   "example": "Instead of typing \"restaurant\" and sifting through fifty names, you get three or four places that match what you asked for, each with a line on why it was picked.",
+   "privacyNote": "Ask Maps uses your location and the places you have searched for or saved in Maps to answer you. The option to connect Gmail is off to begin with; turn it on only if you want to. Don't type Aadhaar, bank details or an OTP in a question."
+  },
   {
    "id": "howto-youtube-video-summary",
    "type": "howto",
@@ -1196,25 +1412,6 @@
    ],
    "prompt": "Write 3 short, warm Diwali wishes in simple English, each 2 to 3 lines long. They are for [who: for example my relatives / friends / customers of my grocery shop]. End each message with my name [name]. Add a few emojis.",
    "example": "\"May the light of the diyas fill your home with joy. Happy Diwali to you and your family! 🪔 - Ramesh\""
-  },
-  {
-   "id": "news-gemini-free-auto-mode",
-   "type": "news",
-   "publishAt": "2026-10-22",
-   "reviewBy": "2026-11-05",
-   "tags": [
-    "news"
-   ],
-   "toolIds": [
-    "gemini"
-   ],
-   "sourceUrl": "https://9to5google.com/2026/10/09/gemini-auto-free-users/",
-   "label": "Gemini news",
-   "title": "Free Gemini now picks its model for you",
-   "hook": "Gemini is still free; it now picks the model itself",
-   "body": "Gemini has several \"brains\" (models): some faster, some smarter. Since October 9, free Gemini users only see \"Auto\" in the model picker. Most questions are answered by Gemini's fastest, lightest model, and Gemini may switch to a stronger model on its own for harder questions. More choices are in the paid plans.",
-   "whyItMatters": "You don't need to change anything and Gemini stays free; for harder tasks, write a clear, complete question and double-check important answers.",
-   "sourceName": "9to5Google"
   },
   {
    "id": "safety-fake-ai-filter-links",
