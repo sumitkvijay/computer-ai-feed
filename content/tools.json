@@ -124,5 +124,46 @@
   "en": {
    "note": "The Google app is already on most Android phones. AI Mode is free and also works in Hindi."
   }
+ },
+ {
+  "id": "google-maps",
+  "name": "Google Maps",
+  "price": "free",
+  "login": "google",
+  "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
+  "web": "https://maps.google.com",
+  "hi": {
+   "note": "ज़्यादातर Android फ़ोन में पहले से है और मुफ़्त है। Ask Maps के लिए Google खाते से लॉगिन चाहिए; यह धीरे-धीरे सबके पास पहुँच रहा है।"
+  },
+  "en": {
+   "note": "Already on most Android phones, and free. Ask Maps needs a Google sign-in and is reaching people gradually."
+  }
+ },
+ {
+  "id": "gboard",
+  "name": "Gboard",
+  "price": "free",
+  "login": "none",
+  "android": "https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin",
+  "hi": {
+   "note": "Google का कीबोर्ड, ज़्यादातर Android फ़ोन में पहले से है। मुफ़्त, और हिंदी में बोलकर लिखना भी चलता है।"
+  },
+  "en": {
+   "note": "Google's keyboard, already on most Android phones. Free, and voice typing works in Hindi too."
+  }
+ },
+ {
+  "id": "gemini-notebook",
+  "name": "Gemini Notebook (NotebookLM)",
+  "price": "freemium",
+  "login": "google",
+  "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind",
+  "web": "https://notebooklm.google.com",
+  "hi": {
+   "note": "Google खाते से मुफ़्त। मुफ़्त में रोज़ की रिकॉर्डिंग और सवालों की सीमा है; ज़्यादा के लिए पैसे वाला प्लान है।"
+  },
+  "en": {
+   "note": "Free with a Google account. Free use has daily limits on recordings and questions; paid plans raise them."
+  }
  }
 ]

@@ -1,0 +1,44 @@
+{
+ "id": "howto-ask-maps-hindi",
+ "type": "howto",
+ "publishAt": "2026-12-08",
+ "reviewBy": "2027-06-08",
+ "tags": [
+  "daily-life",
+  "travel"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "google-maps"
+ ],
+ "hi": {
+  "label": "Maps से पूछें",
+  "title": "Google Maps से हिंदी में पूछें: कहाँ जाएँ, कैसे जाएँ",
+  "hook": "\"बच्चों के खेलने की जगह वाला शाकाहारी होटल\" जैसा पूरा सवाल लिखिए, Maps जगहें सुझा देगा",
+  "steps": [
+   "Google Maps खोलें और ऊपर सर्च बार के पास **Ask Maps** बटन दबाएँ। न दिखे तो Play Store से Maps अपडेट करें। यह धीरे-धीरे सबके पास पहुँच रहा है",
+   "नीचे वाले प्रॉम्प्ट जैसा सवाल हिंदी में लिखें, या माइक दबाकर बोल दें",
+   "जवाब में आई किसी जगह पर दबाएँ। उसकी रेटिंग, लोगों की राय और वहाँ तक का रास्ता वहीं खुल जाएगा",
+   "कुछ और जानना हो तो आगे पूछें, जैसे \"इनमें से किसके पास गाड़ी खड़ी करना आसान है?\"",
+   "खुलने का समय और भीड़ की जानकारी कभी-कभी पुरानी निकलती है। दूर जाना हो तो निकलने से पहले वहाँ फ़ोन करके पूछ लें"
+  ],
+  "prompt": "आज शाम परिवार के साथ बाहर खाना खाने जाना है। मेरे आसपास 5 किलोमीटर के अंदर ऐसा शाकाहारी रेस्टोरेंट बताओ जहाँ बच्चों के खेलने की जगह हो, बैठकर आराम से बात हो सके और जो ज़्यादा महँगा न हो।",
+  "example": "\"होटल\" लिखकर पचास नाम छानने की जगह, तीन-चार ऐसी जगहें सामने आती हैं जो आपकी बताई बातों से मेल खाती हैं, साथ में यह भी कि वे क्यों चुनी गईं।",
+  "privacyNote": "Ask Maps आपकी लोकेशन और Maps में खोजी या सेव की हुई जगहों को देखकर जवाब देता है। Gmail जोड़ने का विकल्प पहले से बंद रहता है; उसे तभी चालू करें जब आप ख़ुद चाहें। सवाल में आधार, बैंक की जानकारी या OTP न लिखें।"
+ },
+ "en": {
+  "label": "Ask Maps",
+  "title": "Ask Google Maps in Hindi where to go and how",
+  "hook": "Ask in full, like \"a veg restaurant with a kids' play area\", and Maps suggests places",
+  "steps": [
+   "Open Google Maps and tap the **Ask Maps** button near the search bar at the top. If it's missing, update Maps from the Play Store. It is reaching people gradually",
+   "Type a question like the prompt below in Hindi or English, or tap the mic and say it",
+   "Tap any place in the answer. Its rating, reviews and the route to it open right there",
+   "Ask a follow-up if you need one, such as \"Which of these is easiest to park near?\"",
+   "Opening hours and how busy a place is can be out of date. If it's a long way, phone the place before you leave"
+  ],
+  "prompt": "I want to take my family out for dinner this evening. Suggest a vegetarian restaurant within 5 km of me that has a play area for children, is quiet enough to sit and talk, and is not too expensive.",
+  "example": "Instead of typing \"restaurant\" and sifting through fifty names, you get three or four places that match what you asked for, each with a line on why it was picked.",
+  "privacyNote": "Ask Maps uses your location and the places you have searched for or saved in Maps to answer you. The option to connect Gmail is off to begin with; turn it on only if you want to. Don't type Aadhaar, bank details or an OTP in a question."
+ }
+}

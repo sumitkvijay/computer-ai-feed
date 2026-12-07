@@ -1,0 +1,45 @@
+{
+ "id": "howto-notes-to-audio",
+ "type": "howto",
+ "publishAt": "2026-12-14",
+ "reviewBy": "2027-06-14",
+ "tags": [
+  "study"
+ ],
+ "minutes": "5 min",
+ "toolIds": [
+  "gemini-notebook"
+ ],
+ "hi": {
+  "label": "सुनकर पढ़ें",
+  "title": "अपने नोट्स को हिंदी में सुनने लायक़ बनाएँ",
+  "hook": "पाठ की PDF डालिए, दो आवाज़ें उसे बातचीत की तरह समझाकर सुना देंगी",
+  "steps": [
+   "Play Store से **Gemini Notebook** ऐप डालें (पहले इसका नाम NotebookLM था) और Google खाते से लॉगिन करें",
+   "नई नोटबुक बनाएँ और उसमें पाठ की PDF, अपने नोट्स या किसी पढ़ाई वाले YouTube वीडियो का लिंक जोड़ें",
+   "आवाज़ हिंदी में चाहिए तो Settings में **Output language** में हिंदी चुनें",
+   "**Audio Overview** दबाएँ। कुछ मिनट में एक रिकॉर्डिंग बनती है जिसमें दो आवाज़ें पाठ पर बात करती हैं",
+   "सुनने के बाद चैट में नीचे वाला प्रॉम्प्ट लिखकर ख़ुद को परख लें। जवाब आपकी डाली हुई चीज़ों से ही आते हैं",
+   "मुफ़्त में रोज़ गिनी-चुनी रिकॉर्डिंग ही बनती हैं। AI से चूक हो सकती है, इसलिए तारीख़ें, फ़ॉर्मूले और परिभाषाएँ किताब से मिला लें"
+  ],
+  "prompt": "इस पाठ से 5 छोटे सवाल पूछो, एक-एक करके। मेरे हर जवाब के बाद बताओ कि सही है या ग़लत, और सही जवाब पाठ के किस हिस्से में लिखा है।",
+  "example": "इतिहास का बीस पन्नों का पाठ, बस में बैठे-बैठे दस मिनट की बातचीत की तरह सुन लिया, और फिर पाँच सवालों से दोहरा भी लिया।",
+  "privacyNote": "इसमें सिर्फ़ पढ़ाई की चीज़ें डालें। आधार, PAN, बैंक के काग़ज़, मार्कशीट या किसी की निजी चिट्ठी जैसे दस्तावेज़ न डालें।"
+ },
+ "en": {
+  "label": "Audio notes",
+  "title": "Turn your study notes into something to listen to",
+  "hook": "Add a chapter PDF and two voices talk you through it like a conversation",
+  "steps": [
+   "Install the **Gemini Notebook** app from the Play Store (it used to be called NotebookLM) and sign in with your Google account",
+   "Make a new notebook and add the chapter PDF, your own notes or the link to a study video on YouTube",
+   "If you want the audio in Hindi, choose Hindi under **Output language** in Settings",
+   "Tap **Audio Overview**. In a few minutes it makes a recording in which two voices discuss the chapter",
+   "After listening, type the prompt below in the chat to test yourself. Answers come only from what you added",
+   "Free use allows only a few recordings a day. AI can slip up, so check dates, formulas and definitions against your book"
+  ],
+  "prompt": "Ask me 5 short questions from this chapter, one at a time. After each answer, tell me whether I am right or wrong, and which part of the chapter has the correct answer.",
+  "example": "A twenty-page history chapter, heard as a ten-minute conversation on the bus, and then revised with five questions.",
+  "privacyNote": "Add only study material. Don't add documents such as Aadhaar, PAN, bank papers, mark sheets or anyone's private letters."
+ }
+}

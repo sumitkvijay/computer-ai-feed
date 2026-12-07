@@ -1,0 +1,45 @@
+{
+ "id": "howto-explain-error-message",
+ "type": "howto",
+ "publishAt": "2026-12-11",
+ "reviewBy": "2027-06-11",
+ "tags": [
+  "daily-life",
+  "work"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "एरर समझें",
+  "title": "स्क्रीन पर आया एरर मैसेज AI से समझें",
+  "hook": "कंप्यूटर या फ़ोन पर अंग्रेज़ी में कुछ अटक गया? उसकी फ़ोटो दिखाकर पूछिए, अब क्या करूँ",
+  "steps": [
+   "जिस स्क्रीन पर एरर (गड़बड़ी का मैसेज) आया है, उसकी फ़ोन से एक साफ़ फ़ोटो लें या स्क्रीनशॉट लें",
+   "फ़ोटो देख लें: उसमें पासवर्ड, OTP, खाता नंबर या कोई निजी काग़ज़ न दिखे। दिखे तो उतना हिस्सा काट दें",
+   "Gemini या ChatGPT खोलें, + दबाकर वह फ़ोटो जोड़ें और नीचे वाला प्रॉम्प्ट चिपकाएँ",
+   "बताए हुए क़दम एक-एक करके आज़माएँ। कोई क़दम समझ न आए तो पूछें: \"यह बटन कहाँ मिलेगा?\"",
+   "AI कहे कि कोई नया सॉफ़्टवेयर डालो, फ़ाइलें मिटाओ या किसी नंबर पर फ़ोन करो, तो पहले किसी जानकार से पूछ लें"
+  ],
+  "prompt": "इस फ़ोटो में मेरी स्क्रीन पर एक एरर मैसेज दिख रहा है। सरल हिंदी में बताओ कि इसका मतलब क्या है और इसे ठीक करने के लिए मुझे क्या करना चाहिए। क़दम एक-एक करके, नंबर लगाकर बताओ। मैं कंप्यूटर में नया हूँ।",
+  "example": "प्रिंटर पर \"Driver is unavailable\" लिखा आ रहा था। AI ने बताया कि इसका मतलब क्या है और Settings में कहाँ जाकर इसे ठीक करना है।",
+  "privacyNote": "फ़ोटो या स्क्रीनशॉट में पासवर्ड, OTP, बैंक या आधार की जानकारी न आने दें। दफ़्तर के कंप्यूटर की स्क्रीन की फ़ोटो डालने से पहले देख लें कि उसमें दफ़्तर का कोई निजी काग़ज़ न दिख रहा हो।"
+ },
+ "en": {
+  "label": "Error help",
+  "title": "Get AI to explain an error message on your screen",
+  "hook": "Stuck on a confusing message on your computer or phone? Show a photo and ask what to do",
+  "steps": [
+   "Take one clear photo with your phone, or a screenshot, of the screen showing the error (the message that says something went wrong)",
+   "Look at the photo: it should not show a password, OTP, account number or any private paper. If it does, crop that part out",
+   "Open Gemini or ChatGPT, tap + to add the photo and paste the prompt below",
+   "Try the steps one at a time. If a step is unclear, ask: \"Where do I find this button?\"",
+   "If the AI tells you to install new software, delete files or phone a number, ask someone who knows computers first"
+  ],
+  "prompt": "This photo shows an error message on my screen. Tell me in simple English what it means and what I should do to fix it. Give the steps one by one, numbered. I am new to computers.",
+  "example": "A printer kept showing \"Driver is unavailable\". The AI explained what that means and where in Settings to go to fix it.",
+  "privacyNote": "Keep passwords, OTPs, bank and Aadhaar details out of the photo or screenshot. Before uploading a photo of an office computer's screen, check that no private office paper is showing."
+ }
+}

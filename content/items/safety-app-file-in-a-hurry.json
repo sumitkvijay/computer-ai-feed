@@ -1,0 +1,49 @@
+{
+ "id": "safety-app-file-in-a-hurry",
+ "type": "safety",
+ "publishAt": "2026-12-09",
+ "reviewBy": "2027-06-09",
+ "tags": [
+  "safety",
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "hi": {
+  "label": "फ़ाइल वाला ऐप",
+  "title": "\"अभी यह ऐप डालो\" कहकर फ़ाइल भेजे, तो रुक जाएँ",
+  "hook": "जम्मू-कश्मीर पुलिस की चेतावनी: नकली आवाज़, नकली वीडियो और APK फ़ाइल से ठगी बढ़ रही है",
+  "whatsHappening": "30 नवंबर 2026 को जम्मू-कश्मीर पुलिस ने लोगों को चेताया कि ठग अब AI से बने **नकली वीडियो**, **नकली आवाज़** और नुक़सान पहुँचाने वाली **APK फ़ाइल** का सहारा ले रहे हैं। APK फ़ाइल यानी ऐसा ऐप जो Play Store से नहीं, सीधे एक फ़ाइल से फ़ोन में डलता है। पुलिस के मुताबिक़ ठग जल्दबाज़ी मचाते हैं, ताकि आप जाँचने से पहले ही कुछ कर बैठें। ऐसा ऐप फ़ोन में पड़ जाए तो वह आपके मैसेज और OTP तक पहुँच सकता है।",
+  "howToSpot": [
+   "WhatsApp या SMS पर ऐसी फ़ाइल आई है जिसके नाम के आख़िर में **.apk** लिखा है, चाहे उसे न्योता, चालान या बैंक का अपडेट बताया गया हो",
+   "फ़ोन पर कोई बार-बार कह रहा है \"अभी डालिए, वरना खाता बंद हो जाएगा\"",
+   "फ़ोन ख़ुद चेतावनी दे रहा है कि यह ऐप अनजान जगह से आ रहा है, और सामने वाला कह रहा है \"Allow दबा दीजिए\"",
+   "आवाज़ या वीडियो किसी अपने या किसी अफ़सर जैसा है, पर नंबर नया है और वह सवालों से बच रहा है"
+  ],
+  "whatToDo": [
+   "ऐसी फ़ाइल न खोलें। ऐप सिर्फ़ **Play Store** से डालें",
+   "कॉल काट दें और बैंक, दफ़्तर या रिश्तेदार को उनके पुराने, जाने-पहचाने नंबर पर ख़ुद फ़ोन करके पूछें",
+   "ग़लती से ऐप डल गया हो तो इंटरनेट बंद करें, ऐप हटाएँ और बैंक को बताकर UPI PIN और पासवर्ड बदलें",
+   "पैसे कट गए हों तो तुरंत 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "APK file trap",
+  "title": "Sent a file and told \"install this app now\"? Stop",
+  "hook": "J&K Police warn: fraud using cloned voices, fake videos and APK files is growing",
+  "whatsHappening": "On 30 November 2026, Jammu and Kashmir Police warned people that fraudsters now rely on AI-made **fake videos**, **cloned voices** and harmful **APK files**. An APK file is an app that goes onto your phone straight from a file instead of from the Play Store. Police say the fraudsters create a rush so that you act before you check. Once such an app is on your phone, it can get at your messages and OTPs.",
+  "howToSpot": [
+   "A file has come on WhatsApp or SMS with a name ending in **.apk**, even if it is called an invitation, a challan or a bank update",
+   "Someone on the phone keeps saying \"install it right now or your account will be closed\"",
+   "Your phone itself warns that the app comes from an unknown source, and the caller says \"just tap Allow\"",
+   "The voice or video is like a relative's or an officer's, but the number is new and they dodge your questions"
+  ],
+  "whatToDo": [
+   "Don't open such a file. Install apps only from the **Play Store**",
+   "Hang up and call the bank, office or relative yourself on the old number you already know",
+   "If you installed it by mistake, turn off the internet, remove the app, tell your bank and change your UPI PIN and passwords",
+   "If money has gone, call 1930 at once or report it on cybercrime.gov.in"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}
