@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
  "minAppVersionCode": 1,
- "generatedAt": "2026-12-07T03:38:12Z",
+ "generatedAt": "2026-12-14T05:18:40Z",
  "stories": [
-  "howto-ask-maps-hindi",
-  "safety-app-file-in-a-hurry",
-  "howto-voice-typing-hindi",
-  "howto-explain-error-message",
-  "trend-christmas-ai-photo",
-  "howto-gift-ideas-budget",
-  "howto-notes-to-audio"
+  "howto-photos-recap-2026",
+  "safety-relative-abroad-arrest-call",
+  "howto-write-polite-email",
+  "news-whatsapp-scam-alert",
+  "howto-listen-to-web-page",
+  "trend-new-year-ai-photo",
+  "howto-spreadsheet-formula-help"
  ],
- "featured": "howto-ask-maps-hindi",
+ "featured": "howto-photos-recap-2026",
  "tasks": [
   {
    "id": "writing",
@@ -151,9 +151,200 @@
    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind",
    "web": "https://notebooklm.google.com",
    "loginNote": "Free with a Google account. Free use has daily limits on recordings and questions; paid plans raise them."
+  },
+  {
+   "id": "chrome",
+   "name": "Google Chrome",
+   "price": "free",
+   "login": "none",
+   "android": "https://play.google.com/store/apps/details?id=com.android.chrome",
+   "web": "https://www.google.com/chrome/",
+   "loginNote": "The app for browsing the internet, already on most Android phones. Free, and works without signing in."
   }
  ],
  "items": [
+  {
+   "id": "howto-spreadsheet-formula-help",
+   "type": "howto",
+   "publishAt": "2026-12-21",
+   "reviewBy": "2027-06-21",
+   "tags": [
+    "work",
+    "study"
+   ],
+   "minutes": "5 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Formula help",
+   "title": "Forgot the Excel formula? Ask AI for it",
+   "hook": "Say what is in which column and what you want worked out, and AI writes the formula",
+   "steps": [
+    "Look at your Excel or Google Sheets sheet and note what is in which column, for example names in A and amounts in B, and from which row to which row",
+    "Open Gemini or ChatGPT, paste the prompt below and describe your own sheet in it",
+    "AI gives you a formula, such as **=SUM(B2:B31)**. A formula is a small calculation that starts with = and works out the answer by itself",
+    "Copy it, paste it into the cell where you want the answer and press Enter",
+    "If you get an error, type that error to the AI and ask. And add up two or three rows yourself to make sure the answer is right"
+   ],
+   "prompt": "I use [Excel or Google Sheets] and I am a beginner. In my sheet, column A has the item name, column B has the price and column C has how many were sold. The data is in rows 2 to 31. I want [what you need: for example, the total amount for each row and the whole month's total at the bottom]. Write the formula, tell me which cell to put it in, and explain in simple words what it does.",
+   "example": "You get formulas like =B2\\*C2 and =SUM(D2:D31), along with which cell each one goes in and why.",
+   "privacyNote": "Tell the AI only what is in each column. Don't paste the whole sheet, people's names and phone numbers, bank accounts or private office data into it."
+  },
+  {
+   "id": "trend-new-year-ai-photo",
+   "type": "trend",
+   "publishAt": "2026-12-20",
+   "reviewBy": "2027-01-10",
+   "tags": [
+    "photo"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "New Year pic",
+   "title": "The New Year 2027 AI photo trend",
+   "hook": "You among fireworks and sparklers. This trend is back ahead of the new year",
+   "steps": [
+    "Open the Gemini or ChatGPT app",
+    "Tap + and add one clear photo of yourself, facing the camera",
+    "Paste the prompt below",
+    "Look closely at the year in the picture. AI sometimes writes something other than 2027. If it's wrong, write \"fix only the digits so they read exactly 2027\"",
+    "The free plan makes only a few pictures a day. If none comes, try again after a few hours"
+   ],
+   "prompt": "Make a New Year's Eve picture of the person in this photo. They are standing on a rooftop holding a lit sparkler, with colourful fireworks in the night sky behind them. Dress them in simple, smart clothes such as a dark kurta or sweater. Behind them, gold balloons clearly spell 2027. Keep the face, hair and skin tone exactly the same as in the photo. Do not add any other people or logos.",
+   "example": "A picture of you on a rooftop with a sparkler, fireworks behind and 2027 in gold balloons, ready to send with your wishes on the night of 31 December.",
+   "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Don't put photos into unknown \"Happy New Year photo frame\" links or apps: use only well-known apps like Gemini or ChatGPT."
+  },
+  {
+   "id": "howto-listen-to-web-page",
+   "type": "howto",
+   "publishAt": "2026-12-19",
+   "reviewBy": "2027-06-19",
+   "tags": [
+    "daily-life",
+    "study"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "chrome"
+   ],
+   "label": "Hear a page",
+   "title": "Let Chrome read a long article aloud to you",
+   "hook": "Tired eyes or tiny letters? Chrome can read the whole page out loud",
+   "steps": [
+    "Open Chrome on your phone and open the news story or article you want to read. To try it out, search Google for the line below and open any result",
+    "Tap the **three dots (⋮)** at the top right and choose **Listen to this page**",
+    "A small player opens at the bottom and the page starts playing. Pause, go back a little or skip ahead from there",
+    "Tap **1.0x** to make it faster or slower. To change the reading voice, open the player and go to **Options > Voice**",
+    "It does not work on every website. If the menu line is missing, update Chrome from the Play Store or try another page"
+   ],
+   "prompt": "Easy way to make gajar ka halwa in winter",
+   "example": "Hearing a full article while you work in the kitchen or sit on a bus. It keeps playing with the screen off, and Hindi pages are read out in Hindi.",
+   "privacyNote": "This needs Chrome's \"Make searches and browsing better\" setting to be on, which sends the addresses of pages you open to Google. Don't use it on bank, email or other private pages, and use earphones when people are around."
+  },
+  {
+   "id": "news-whatsapp-scam-alert",
+   "type": "news",
+   "publishAt": "2026-12-18",
+   "reviewBy": "2027-01-01",
+   "tags": [
+    "news",
+    "safety"
+   ],
+   "sourceUrl": "https://www.freepressjournal.in/tech/whatsapp-launches-scam-alert-with-sebi-to-flag-suspicious-chats-potential-threats-how-to-turn-it-on",
+   "label": "Scam Alert",
+   "title": "WhatsApp's new Scam Alert warns you about risky chats",
+   "hook": "If a stranger's message looks like fraud, WhatsApp pauses the chat and warns you",
+   "body": "On 8 December 2026, WhatsApp launched a feature called **Scam Alert**. In India it was introduced together with SEBI, the government body that watches over the stock market, because fake \"sure profit\" investment groups have grown so much. It is not on by default. To turn it on, open **Settings > Account > Scam Alert** in WhatsApp. After that, if a message from an unknown number looks like fraud, the chat is paused and you see \"This may be a scam\". It also shows which country the number is from and whether the two of you share any group. You can block and report the sender, or carry on with the chat if you know them. WhatsApp says the check happens inside your phone and your messages are not sent anywhere.",
+   "whyItMatters": "It is free, but for now it understands only messages written in English. Fraud messages written in Hindi may slip past it; more languages are due next year. WhatsApp itself says it will not catch every scam. So even when no warning comes, don't open unknown links and never share an OTP. If you can't see it in Settings, update WhatsApp and look again in a few weeks.",
+   "sourceName": "Free Press Journal"
+  },
+  {
+   "id": "howto-write-polite-email",
+   "type": "howto",
+   "publishAt": "2026-12-17",
+   "reviewBy": "2027-06-17",
+   "tags": [
+    "writing",
+    "work"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Write email",
+   "title": "Get AI to write a proper email in English",
+   "hook": "Say what you want in Hindi, and AI turns it into a clear, polite English email",
+   "steps": [
+    "Open the Gemini or ChatGPT app",
+    "Paste the prompt below and fill in the brackets with your own details: who the email is for and what you want to say",
+    "AI gives you two things: a **Subject** (the topic of the email, which goes in the top line) and the full message",
+    "If the email is long or too heavy, write \"make it shorter and simpler\". When it looks right, copy it and paste it into Gmail",
+    "Check names, dates and amounts yourself before sending. AI sometimes adds a detail of its own"
+   ],
+   "prompt": "Write a short, polite email in English for me. It is for [who: for example, the school principal]. What I want to say: [your point: for example, I have not received my son's fee receipt, please send it]. Give one Subject line at the top. Keep the email to 5 or 6 lines in simple English. Below it, explain in Hindi what the email says.",
+   "example": "A clean five or six line email starting with \"Subject: Request for fee receipt\", with its meaning in Hindi underneath so you know what you are sending.",
+   "privacyNote": "Don't type an Aadhaar number, bank account details, a password or an OTP in the prompt. If the email really needs something like that, leave a blank and fill it in yourself in Gmail."
+  },
+  {
+   "id": "safety-relative-abroad-arrest-call",
+   "type": "safety",
+   "publishAt": "2026-12-16",
+   "reviewBy": "2027-06-16",
+   "tags": [
+    "safety",
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "label": "Fake officer",
+   "title": "Beware the \"your son is in custody abroad\" call",
+   "hook": "A mother in Ludhiana lost ₹18.5 lakh. The \"officer\" played a fake copy of her son's voice",
+   "whatsHappening": "According to news reports from December 2026, a 70-year-old woman in Ludhiana got a call from people claiming to be **Interpol officers**. They said her son, who lives in the US, had caused an accident and was in police custody. Then they played an AI-made **fake recording of her son crying** for help. For two days they kept her on the phone for hours so that she could not talk to anyone else. She sent ₹18.5 lakh in several payments for \"bail\" and \"hospital costs\". When she finally reached her son, she learned nothing had happened to him.",
+   "howToSpot": [
+    "The caller says they are from the police, Interpol or an embassy, and that your relative living away has been arrested or is in hospital",
+    "You hear a crying or frightened voice for a few moments, but you are not allowed to talk to that person properly",
+    "You are told \"don't hang up, don't tell anyone\" and are kept on the line for hours",
+    "They want money right away by UPI or to an unknown account, for bail, a fine or treatment"
+   ],
+   "whatToDo": [
+    "Don't panic. Hang up. Real police do not ask for bail money over the phone",
+    "Call or WhatsApp your son, daughter or relative yourself on their **old saved number**. If there's no answer, ask someone who lives with them",
+    "Before sending any money, tell one person at home or a neighbour. Fraudsters want you to stay alone",
+    "If money has gone, call 1930 at once or report it on cybercrime.gov.in. The sooner you report, the better the chance of stopping the money"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-photos-recap-2026",
+   "type": "howto",
+   "publishAt": "2026-12-15",
+   "reviewBy": "2027-01-31",
+   "tags": [
+    "photo",
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "google-photos"
+   ],
+   "label": "2026 Recap",
+   "title": "See your 2026 Recap in Google Photos",
+   "hook": "A short look back at your year, put together by Photos from your own pictures",
+   "steps": [
+    "Update Google Photos from the Play Store and open the app. Recap shows only in the phone app, not on a computer",
+    "Look for **2026 Recap** in the Memories strip at the very top. If it's not there, look under **Collections** at the bottom",
+    "Tap it to play. It shows how many photos you took this year, how many selfies, and who you photographed the most",
+    "If you don't like a photo, remove it or swap in another one. You can also hide a particular person from the Recap",
+    "No Recap? Don't worry: it has been reaching people gradually since 7 December. Also check that photo backup and Face Groups are on. People with only a few photos this year may not get one"
+   ],
+   "prompt": "This was our 2026: a few trips, a few festivals and plenty of memories. Wishing all of you a very happy new year!",
+   "example": "A minute or two of your year, from a January picnic to Diwali, set to music. When you send it, you can paste the message above along with it.",
+   "privacyNote": "Recap is made from your backed-up photos, and only you can see it until you share it. Watch it fully before sending, in case a photo of a paper, Aadhaar or bank detail has slipped in. Before posting a Recap with other people or children in it publicly, ask them or the family first."
+  },
   {
    "id": "howto-notes-to-audio",
    "type": "howto",
