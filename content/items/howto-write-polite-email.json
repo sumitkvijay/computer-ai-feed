@@ -1,0 +1,45 @@
+{
+ "id": "howto-write-polite-email",
+ "type": "howto",
+ "publishAt": "2026-12-17",
+ "reviewBy": "2027-06-17",
+ "tags": [
+  "writing",
+  "work"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "ईमेल लिखें",
+  "title": "AI से इंग्लिश में सही ईमेल लिखवाएँ",
+  "hook": "बात हिंदी में बताइए, AI उसे साफ़ और तमीज़ वाली इंग्लिश ईमेल बना देगा",
+  "steps": [
+   "Gemini या ChatGPT ऐप खोलें",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और ब्रैकेट वाली जगहों पर अपनी बात लिखें: ईमेल किसे भेजनी है और क्या कहना है",
+   "AI दो चीज़ें देगा: **Subject** (ईमेल का विषय, जो सबसे ऊपर वाली लाइन में जाता है) और ईमेल का पूरा मैसेज",
+   "ईमेल लंबी या बहुत भारी लगे तो लिखें \"इसे और छोटा और आसान करो\"। ठीक लगे तो कॉपी करके Gmail में चिपका दें",
+   "भेजने से पहले नाम, तारीख़ और रक़म ख़ुद मिला लें। AI कभी-कभी अपनी तरफ़ से कोई बात जोड़ देता है"
+  ],
+  "prompt": "मुझे इंग्लिश में एक छोटी और विनम्र ईमेल लिखकर दो। ईमेल [किसे: जैसे स्कूल की प्रिंसिपल मैडम] को भेजनी है। बात यह है: [अपनी बात हिंदी में: जैसे मेरे बेटे की फ़ीस की रसीद नहीं मिली है, कृपया भेज दें]। सबसे ऊपर Subject की एक लाइन दो। ईमेल 5-6 लाइन की हो और आसान इंग्लिश में हो। नीचे हिंदी में बता दो कि ईमेल में क्या लिखा है।",
+  "example": "\"Subject: Request for fee receipt\" से शुरू होने वाली पाँच-छह लाइन की साफ़ ईमेल, और नीचे हिंदी में उसका मतलब, ताकि आपको पता रहे कि आप क्या भेज रहे हैं।",
+  "privacyNote": "प्रॉम्प्ट में आधार नंबर, बैंक खाते की जानकारी, पासवर्ड या OTP न लिखें। ऐसी कोई चीज़ ईमेल में जानी ही हो तो उसकी जगह ख़ाली छोड़ दें और Gmail में ख़ुद भरें।"
+ },
+ "en": {
+  "label": "Write email",
+  "title": "Get AI to write a proper email in English",
+  "hook": "Say what you want in Hindi, and AI turns it into a clear, polite English email",
+  "steps": [
+   "Open the Gemini or ChatGPT app",
+   "Paste the prompt below and fill in the brackets with your own details: who the email is for and what you want to say",
+   "AI gives you two things: a **Subject** (the topic of the email, which goes in the top line) and the full message",
+   "If the email is long or too heavy, write \"make it shorter and simpler\". When it looks right, copy it and paste it into Gmail",
+   "Check names, dates and amounts yourself before sending. AI sometimes adds a detail of its own"
+  ],
+  "prompt": "Write a short, polite email in English for me. It is for [who: for example, the school principal]. What I want to say: [your point: for example, I have not received my son's fee receipt, please send it]. Give one Subject line at the top. Keep the email to 5 or 6 lines in simple English. Below it, explain in Hindi what the email says.",
+  "example": "A clean five or six line email starting with \"Subject: Request for fee receipt\", with its meaning in Hindi underneath so you know what you are sending.",
+  "privacyNote": "Don't type an Aadhaar number, bank account details, a password or an OTP in the prompt. If the email really needs something like that, leave a blank and fill it in yourself in Gmail."
+ }
+}

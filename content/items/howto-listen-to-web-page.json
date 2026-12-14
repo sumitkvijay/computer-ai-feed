@@ -1,0 +1,44 @@
+{
+ "id": "howto-listen-to-web-page",
+ "type": "howto",
+ "publishAt": "2026-12-19",
+ "reviewBy": "2027-06-19",
+ "tags": [
+  "daily-life",
+  "study"
+ ],
+ "minutes": "2 min",
+ "toolIds": [
+  "chrome"
+ ],
+ "hi": {
+  "label": "पेज सुनें",
+  "title": "लंबा लेख पढ़ने की जगह Chrome से सुन लें",
+  "hook": "आँखें थक जाती हैं या अक्षर छोटे लगते हैं? Chrome पूरा पेज बोलकर सुना देता है",
+  "steps": [
+   "फ़ोन में Chrome खोलें और वह ख़बर या लेख खोलें जो पढ़ना है। आज़माने के लिए नीचे वाली लाइन Google में खोजकर कोई भी नतीजा खोल लें",
+   "ऊपर दाईं तरफ़ **तीन बिंदु (⋮)** दबाएँ और **Listen to this page** चुनें",
+   "नीचे एक छोटा प्लेयर खुलेगा और पेज पढ़ा जाने लगेगा। यहीं से रोकें, थोड़ा पीछे जाएँ या आगे बढ़ाएँ",
+   "तेज़ या धीमा सुनना हो तो **1.0x** दबाएँ। पढ़ने वाली आवाज़ बदलनी हो तो प्लेयर खोलकर **Options > Voice** में जाएँ",
+   "यह हर वेबसाइट पर नहीं चलता। मेन्यू में यह लाइन न दिखे तो Play Store से Chrome अपडेट करें या कोई दूसरा पेज आज़माएँ"
+  ],
+  "prompt": "सर्दियों में गाजर का हलवा बनाने का आसान तरीक़ा",
+  "example": "रसोई में काम करते हुए या बस में बैठे-बैठे पूरा लेख सुन लेना। स्क्रीन बंद करने पर भी आवाज़ चलती रहती है, और हिंदी के पेज हिंदी में ही पढ़े जाते हैं।",
+  "privacyNote": "यह सुविधा Chrome की \"Make searches and browsing better\" सेटिंग चालू होने पर चलती है, जिसमें खोले गए पेजों के पते Google को जाते हैं। बैंक, ईमेल या किसी निजी पेज पर इसे न चलाएँ, और आसपास लोग हों तो ईयरफ़ोन लगा लें।"
+ },
+ "en": {
+  "label": "Hear a page",
+  "title": "Let Chrome read a long article aloud to you",
+  "hook": "Tired eyes or tiny letters? Chrome can read the whole page out loud",
+  "steps": [
+   "Open Chrome on your phone and open the news story or article you want to read. To try it out, search Google for the line below and open any result",
+   "Tap the **three dots (⋮)** at the top right and choose **Listen to this page**",
+   "A small player opens at the bottom and the page starts playing. Pause, go back a little or skip ahead from there",
+   "Tap **1.0x** to make it faster or slower. To change the reading voice, open the player and go to **Options > Voice**",
+   "It does not work on every website. If the menu line is missing, update Chrome from the Play Store or try another page"
+  ],
+  "prompt": "Easy way to make gajar ka halwa in winter",
+  "example": "Hearing a full article while you work in the kitchen or sit on a bus. It keeps playing with the screen off, and Hindi pages are read out in Hindi.",
+  "privacyNote": "This needs Chrome's \"Make searches and browsing better\" setting to be on, which sends the addresses of pages you open to Google. Don't use it on bank, email or other private pages, and use earphones when people are around."
+ }
+}

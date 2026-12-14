@@ -1,0 +1,44 @@
+{
+ "id": "howto-photos-recap-2026",
+ "type": "howto",
+ "publishAt": "2026-12-15",
+ "reviewBy": "2027-01-31",
+ "tags": [
+  "photo",
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "google-photos"
+ ],
+ "hi": {
+  "label": "साल की यादें",
+  "title": "Google Photos में अपना 2026 का Recap देखें",
+  "hook": "पूरे साल की फ़ोटो से बनी छोटी-सी झलक, जो Photos ने ख़ुद तैयार की है",
+  "steps": [
+   "Play Store से Google Photos अपडेट करें और ऐप खोलें। Recap सिर्फ़ फ़ोन के ऐप में दिखता है, कंप्यूटर पर नहीं",
+   "सबसे ऊपर यादों (Memories) वाली पट्टी में **2026 Recap** देखें। वहाँ न हो तो नीचे **Collections** में देखें",
+   "उसे दबाकर चलाएँ। इसमें दिखता है कि साल भर में आपने कितनी फ़ोटो लीं, कितनी सेल्फ़ी लीं और सबसे ज़्यादा फ़ोटो किसकी खींची",
+   "कोई फ़ोटो पसंद न हो तो उसे हटा दें या उसकी जगह दूसरी लगा दें। किसी इंसान की फ़ोटो न दिखानी हो तो उसे छिपा भी सकते हैं",
+   "Recap न दिखे तो घबराएँ नहीं: यह 7 दिसंबर से धीरे-धीरे सबके पास पहुँच रहा है। यह भी देख लें कि फ़ोटो का बैकअप और Face Groups चालू हैं। जिनकी इस साल की फ़ोटो कम हैं, उनका Recap नहीं भी बनता"
+  ],
+  "prompt": "हमारा 2026 कुछ ऐसा रहा। कुछ घूमना-फिरना, कुछ त्योहार और ढेर सारी यादें। आप सबको आने वाले साल की शुभकामनाएँ!",
+  "example": "एक-दो मिनट की झलक, जिसमें जनवरी की पिकनिक से लेकर दिवाली तक की फ़ोटो गाने के साथ चलती हैं। भेजते समय ऊपर लिखा मैसेज साथ में चिपका सकते हैं।",
+  "privacyNote": "Recap आपकी बैकअप की हुई फ़ोटो से बनता है और जब तक आप न भेजें, सिर्फ़ आपको दिखता है। किसी को भेजने से पहले पूरा देख लें कि उसमें किसी काग़ज़, आधार या बैंक की फ़ोटो तो नहीं आ गई। दूसरों और बच्चों की फ़ोटो वाला Recap खुले में पोस्ट करने से पहले उनसे या घरवालों से पूछ लें।"
+ },
+ "en": {
+  "label": "2026 Recap",
+  "title": "See your 2026 Recap in Google Photos",
+  "hook": "A short look back at your year, put together by Photos from your own pictures",
+  "steps": [
+   "Update Google Photos from the Play Store and open the app. Recap shows only in the phone app, not on a computer",
+   "Look for **2026 Recap** in the Memories strip at the very top. If it's not there, look under **Collections** at the bottom",
+   "Tap it to play. It shows how many photos you took this year, how many selfies, and who you photographed the most",
+   "If you don't like a photo, remove it or swap in another one. You can also hide a particular person from the Recap",
+   "No Recap? Don't worry: it has been reaching people gradually since 7 December. Also check that photo backup and Face Groups are on. People with only a few photos this year may not get one"
+  ],
+  "prompt": "This was our 2026: a few trips, a few festivals and plenty of memories. Wishing all of you a very happy new year!",
+  "example": "A minute or two of your year, from a January picnic to Diwali, set to music. When you send it, you can paste the message above along with it.",
+  "privacyNote": "Recap is made from your backed-up photos, and only you can see it until you share it. Watch it fully before sending, in case a photo of a paper, Aadhaar or bank detail has slipped in. Before posting a Recap with other people or children in it publicly, ask them or the family first."
+ }
+}
