@@ -1,0 +1,49 @@
+{
+ "id": "safety-relative-abroad-arrest-call",
+ "type": "safety",
+ "publishAt": "2026-12-16",
+ "reviewBy": "2027-06-16",
+ "tags": [
+  "safety",
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "hi": {
+  "label": "नकली अफ़सर",
+  "title": "\"आपका बेटा विदेश में पकड़ा गया है\" वाली कॉल से बचें",
+  "hook": "लुधियाना में एक माँ से ₹18.5 लाख ठगे गए। \"अफ़सर\" ने बेटे की नकली आवाज़ सुनाई थी",
+  "whatsHappening": "दिसंबर 2026 की ख़बरों के मुताबिक़ लुधियाना की 70 साल की एक महिला को ऐसे लोगों का फ़ोन आया जो ख़ुद को **इंटरपोल का अफ़सर** बता रहे थे। उन्होंने कहा कि अमेरिका में रहने वाले उनके बेटे से एक्सीडेंट हो गया है और वह पुलिस की हिरासत में है। फिर AI से बनी बेटे की **रोती हुई नकली आवाज़** सुनाई। दो दिन तक उन्हें घंटों फ़ोन पर रखा गया, ताकि वे किसी और से बात न कर सकें। ज़मानत और इलाज के नाम पर उन्होंने कई बार में ₹18.5 लाख भेज दिए। बाद में बेटे से बात हुई, तो पता चला कि कुछ हुआ ही नहीं था।",
+  "howToSpot": [
+   "कॉल करने वाला ख़ुद को पुलिस, इंटरपोल या दूतावास का अफ़सर बताए और कहे कि बाहर रहने वाला आपका अपना पकड़ा गया है या अस्पताल में है",
+   "थोड़ी देर के लिए रोती या घबराई आवाज़ सुनाई जाए, पर उससे आराम से बात न करने दी जाए",
+   "कहा जाए \"फ़ोन मत काटिए, किसी को मत बताइए\", और आपको घंटों लाइन पर रखा जाए",
+   "ज़मानत, जुर्माने या इलाज के नाम पर UPI से या किसी अनजान खाते में तुरंत पैसे माँगे जाएँ"
+  ],
+  "whatToDo": [
+   "घबराएँ नहीं। फ़ोन काट दें। असली पुलिस फ़ोन पर ज़मानत के पैसे नहीं माँगती",
+   "अपने बेटे, बेटी या रिश्तेदार को उनके **पुराने सेव नंबर** पर ख़ुद कॉल या WhatsApp करें। जवाब न मिले तो उनके साथ रहने वाले किसी और से पूछें",
+   "पैसे भेजने से पहले घर के किसी एक इंसान या पड़ोसी को ज़रूर बताएँ। ठग चाहते हैं कि आप अकेले रहें",
+   "पैसे चले गए हों तो तुरंत 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें। जितनी जल्दी बताएँगे, पैसे रुकने की उम्मीद उतनी ज़्यादा है"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "Fake officer",
+  "title": "Beware the \"your son is in custody abroad\" call",
+  "hook": "A mother in Ludhiana lost ₹18.5 lakh. The \"officer\" played a fake copy of her son's voice",
+  "whatsHappening": "According to news reports from December 2026, a 70-year-old woman in Ludhiana got a call from people claiming to be **Interpol officers**. They said her son, who lives in the US, had caused an accident and was in police custody. Then they played an AI-made **fake recording of her son crying** for help. For two days they kept her on the phone for hours so that she could not talk to anyone else. She sent ₹18.5 lakh in several payments for \"bail\" and \"hospital costs\". When she finally reached her son, she learned nothing had happened to him.",
+  "howToSpot": [
+   "The caller says they are from the police, Interpol or an embassy, and that your relative living away has been arrested or is in hospital",
+   "You hear a crying or frightened voice for a few moments, but you are not allowed to talk to that person properly",
+   "You are told \"don't hang up, don't tell anyone\" and are kept on the line for hours",
+   "They want money right away by UPI or to an unknown account, for bail, a fine or treatment"
+  ],
+  "whatToDo": [
+   "Don't panic. Hang up. Real police do not ask for bail money over the phone",
+   "Call or WhatsApp your son, daughter or relative yourself on their **old saved number**. If there's no answer, ask someone who lives with them",
+   "Before sending any money, tell one person at home or a neighbour. Fraudsters want you to stay alone",
+   "If money has gone, call 1930 at once or report it on cybercrime.gov.in. The sooner you report, the better the chance of stopping the money"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}

@@ -165,5 +165,19 @@
   "en": {
    "note": "Free with a Google account. Free use has daily limits on recordings and questions; paid plans raise them."
   }
+ },
+ {
+  "id": "chrome",
+  "name": "Google Chrome",
+  "price": "free",
+  "login": "none",
+  "android": "https://play.google.com/store/apps/details?id=com.android.chrome",
+  "web": "https://www.google.com/chrome/",
+  "hi": {
+   "note": "इंटरनेट चलाने वाला ऐप, ज़्यादातर Android फ़ोन में पहले से है। मुफ़्त, और बिना लॉगिन भी चलता है।"
+  },
+  "en": {
+   "note": "The app for browsing the internet, already on most Android phones. Free, and works without signing in."
+  }
  }
 ]

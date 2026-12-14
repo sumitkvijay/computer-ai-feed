@@ -1,0 +1,45 @@
+{
+ "id": "howto-spreadsheet-formula-help",
+ "type": "howto",
+ "publishAt": "2026-12-21",
+ "reviewBy": "2027-06-21",
+ "tags": [
+  "work",
+  "study"
+ ],
+ "minutes": "5 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "शीट फ़ॉर्मूला",
+  "title": "Excel का फ़ॉर्मूला याद नहीं? AI से पूछ लें",
+  "hook": "बस बताइए कि किस खाने में क्या है और क्या निकालना है, AI फ़ॉर्मूला लिख देगा",
+  "steps": [
+   "अपनी Excel या Google Sheets की शीट देखें और नोट करें कि किस कॉलम में क्या है, जैसे A में नाम, B में रक़म, और कौन-सी लाइन से कौन-सी लाइन तक",
+   "Gemini या ChatGPT खोलें और नीचे वाला प्रॉम्प्ट चिपकाकर उसमें अपनी शीट की बात लिखें",
+   "AI एक फ़ॉर्मूला देगा, जैसे **=SUM(B2:B31)**। फ़ॉर्मूला वह छोटा-सा हिसाब है जो = से शुरू होता है और जवाब ख़ुद निकाल देता है",
+   "उसे कॉपी करें, शीट में जिस ख़ाने में जवाब चाहिए वहाँ चिपकाएँ और Enter दबाएँ",
+   "एरर आए तो वही एरर AI को लिखकर पूछें। और दो-तीन लाइनों का हिसाब ख़ुद जोड़कर मिला लें कि जवाब सही आ रहा है"
+  ],
+  "prompt": "मैं [Excel या Google Sheets] इस्तेमाल करता हूँ और नया हूँ। मेरी शीट में कॉलम A में सामान का नाम है, कॉलम B में क़ीमत है और कॉलम C में कितने नग बिके। डेटा लाइन 2 से 31 तक है। मुझे [क्या चाहिए: जैसे हर लाइन की कुल रक़म और सबसे नीचे पूरे महीने का जोड़] चाहिए। फ़ॉर्मूला लिखकर दो, बताओ कि उसे किस ख़ाने में डालना है, और आसान हिंदी में समझाओ कि वह क्या करता है।",
+  "example": "जवाब में =B2\\*C2 और =SUM(D2:D31) जैसे फ़ॉर्मूले मिलते हैं, साथ में यह भी कि कौन-सा किस ख़ाने में जाएगा और क्यों।",
+  "privacyNote": "AI को सिर्फ़ यह बताएँ कि किस कॉलम में क्या है। पूरी शीट, लोगों के नाम-फ़ोन नंबर, बैंक खाते या दफ़्तर की निजी जानकारी उसमें न चिपकाएँ।"
+ },
+ "en": {
+  "label": "Formula help",
+  "title": "Forgot the Excel formula? Ask AI for it",
+  "hook": "Say what is in which column and what you want worked out, and AI writes the formula",
+  "steps": [
+   "Look at your Excel or Google Sheets sheet and note what is in which column, for example names in A and amounts in B, and from which row to which row",
+   "Open Gemini or ChatGPT, paste the prompt below and describe your own sheet in it",
+   "AI gives you a formula, such as **=SUM(B2:B31)**. A formula is a small calculation that starts with = and works out the answer by itself",
+   "Copy it, paste it into the cell where you want the answer and press Enter",
+   "If you get an error, type that error to the AI and ask. And add up two or three rows yourself to make sure the answer is right"
+  ],
+  "prompt": "I use [Excel or Google Sheets] and I am a beginner. In my sheet, column A has the item name, column B has the price and column C has how many were sold. The data is in rows 2 to 31. I want [what you need: for example, the total amount for each row and the whole month's total at the bottom]. Write the formula, tell me which cell to put it in, and explain in simple words what it does.",
+  "example": "You get formulas like =B2\\*C2 and =SUM(D2:D31), along with which cell each one goes in and why.",
+  "privacyNote": "Tell the AI only what is in each column. Don't paste the whole sheet, people's names and phone numbers, bank accounts or private office data into it."
+ }
+}

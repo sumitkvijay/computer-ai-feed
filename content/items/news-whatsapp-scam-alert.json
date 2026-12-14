@@ -1,0 +1,27 @@
+{
+ "id": "news-whatsapp-scam-alert",
+ "type": "news",
+ "publishAt": "2026-12-18",
+ "reviewBy": "2027-01-01",
+ "tags": [
+  "news",
+  "safety"
+ ],
+ "sourceUrl": "https://www.freepressjournal.in/tech/whatsapp-launches-scam-alert-with-sebi-to-flag-suspicious-chats-potential-threats-how-to-turn-it-on",
+ "hi": {
+  "label": "स्कैम अलर्ट",
+  "title": "WhatsApp में आया Scam Alert, ठगी वाले मैसेज पर टोकेगा",
+  "hook": "अनजान नंबर का मैसेज ठगी जैसा लगे तो WhatsApp चैट रोककर चेतावनी दिखाएगा",
+  "body": "8 दिसंबर 2026 को WhatsApp ने **Scam Alert** नाम की नई सुविधा शुरू की। भारत में इसे SEBI (शेयर बाज़ार पर नज़र रखने वाली सरकारी संस्था) के साथ मिलकर लाया गया है, क्योंकि \"पक्का मुनाफ़ा\" वाले नकली निवेश ग्रुप बहुत बढ़ गए हैं। यह अपने-आप चालू नहीं होती। चालू करने के लिए WhatsApp में **Settings > Account > Scam Alert** खोलें। इसके बाद किसी अनजान नंबर का मैसेज ठगी जैसा लगे, तो चैट रुक जाती है और \"This may be a scam\" लिखा आता है। वहीं दिखता है कि नंबर किस देश का है और आप दोनों किसी एक ही ग्रुप में हैं या नहीं। आप भेजने वाले को ब्लॉक और रिपोर्ट कर सकते हैं, या जान-पहचान का हो तो चैट चालू रख सकते हैं। WhatsApp के मुताबिक़ यह जाँच आपके फ़ोन के अंदर ही होती है, मैसेज कहीं बाहर नहीं जाते।",
+  "whyItMatters": "यह मुफ़्त है, पर अभी सिर्फ़ इंग्लिश में लिखे मैसेज समझता है। हिंदी में लिखे ठगी वाले मैसेज इससे छूट सकते हैं; और भाषाएँ अगले साल आएँगी। WhatsApp ख़ुद कहता है कि यह हर ठगी नहीं पकड़ता। इसलिए चेतावनी न भी आए, तो भी अनजान लिंक न खोलें और किसी को OTP न बताएँ। Settings में यह न दिखे तो WhatsApp अपडेट करें और कुछ हफ़्ते बाद फिर देखें।",
+  "sourceName": "Free Press Journal"
+ },
+ "en": {
+  "label": "Scam Alert",
+  "title": "WhatsApp's new Scam Alert warns you about risky chats",
+  "hook": "If a stranger's message looks like fraud, WhatsApp pauses the chat and warns you",
+  "body": "On 8 December 2026, WhatsApp launched a feature called **Scam Alert**. In India it was introduced together with SEBI, the government body that watches over the stock market, because fake \"sure profit\" investment groups have grown so much. It is not on by default. To turn it on, open **Settings > Account > Scam Alert** in WhatsApp. After that, if a message from an unknown number looks like fraud, the chat is paused and you see \"This may be a scam\". It also shows which country the number is from and whether the two of you share any group. You can block and report the sender, or carry on with the chat if you know them. WhatsApp says the check happens inside your phone and your messages are not sent anywhere.",
+  "whyItMatters": "It is free, but for now it understands only messages written in English. Fraud messages written in Hindi may slip past it; more languages are due next year. WhatsApp itself says it will not catch every scam. So even when no warning comes, don't open unknown links and never share an OTP. If you can't see it in Settings, update WhatsApp and look again in a few weeks.",
+  "sourceName": "Free Press Journal"
+ }
+}
