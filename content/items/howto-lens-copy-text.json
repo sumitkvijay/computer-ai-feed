@@ -1,0 +1,47 @@
+{
+ "id": "howto-lens-copy-text",
+ "type": "howto",
+ "publishAt": "2026-12-26",
+ "reviewBy": "2027-06-26",
+ "tags": [
+  "writing",
+  "study"
+ ],
+ "minutes": "2 min",
+ "toolIds": [
+  "google-lens",
+  "gemini"
+ ],
+ "hi": {
+  "label": "टेक्स्ट कॉपी",
+  "title": "काग़ज़ पर छपा लिखा Google Lens से फ़ोन में उतारें",
+  "hook": "किताब का पन्ना या छपा नोटिस दोबारा टाइप मत कीजिए। कैमरा दिखाइए और लिखा कॉपी कर लीजिए",
+  "steps": [
+   "Google ऐप खोलें और सर्च बार में कैमरे वाला बटन (Lens) दबाएँ",
+   "कैमरा काग़ज़ के ठीक ऊपर सीधा रखें, रोशनी अच्छी हो, और नीचे का गोल बटन दबाकर फ़ोटो लें",
+   "फ़ोटो में जिस लाइन से शुरू करना है उसके पहले शब्द को दबाएँ और उँगली आख़िरी शब्द तक खींचें। **Select all** दिखे तो उसे दबाकर पूरा लिखा एक साथ चुन सकते हैं",
+   "नीचे **Copy** दबाएँ। अब WhatsApp, ईमेल या नोट्स ऐप खोलें, लिखने वाली जगह को दबाकर रखें और **Paste** चुनें",
+   "भेजने से पहले एक बार पढ़ लें। Lens अंक, नाम और हाथ की लिखाई में अक्सर ग़लती करता है। हिंदी में छपा लिखा भी कॉपी हो जाता है",
+   "लिखा टूटा-फूटा आए, तो उसे Gemini में नीचे वाले प्रॉम्प्ट के साथ चिपका दें"
+  ],
+  "prompt": "नीचे का लिखा मैंने एक छपे काग़ज़ से कॉपी किया है। इसकी टूटी हुई लाइनें जोड़कर साफ़ पैराग्राफ़ में लिख दो और स्पेलिंग की ग़लतियाँ ठीक कर दो। कोई बात जोड़ना या हटाना मत। जहाँ कोई शब्द या अंक समझ न आए, वहाँ [?] लगा दो।\n\n[यहाँ कॉपी किया हुआ लिखा चिपकाएँ]",
+  "example": "स्कूल से आया छपा नोटिस या किताब का एक पैराग्राफ़, जो बिना टाइप किए सीधे WhatsApp पर भेजा जा सके।",
+  "privacyNote": "आपकी ली हुई फ़ोटो Google तक जाती है। आधार, PAN, बैंक की पासबुक, चेक या OTP वाली स्क्रीन को इस तरह स्कैन न करें, और कॉपी किया हुआ निजी लिखा किसी AI ऐप में न चिपकाएँ।"
+ },
+ "en": {
+  "label": "Copy text",
+  "title": "Copy printed text from paper to your phone with Lens",
+  "hook": "Don't retype a book page or a printed notice. Point the camera and copy the words",
+  "steps": [
+   "Open the Google app and tap the camera button (Lens) in the search bar",
+   "Hold the camera flat over the paper in good light and tap the round button to take a photo",
+   "In the photo, press the first word of the part you want and drag your finger to the last word. If you see **Select all**, tap it to choose all the text at once",
+   "Tap **Copy** at the bottom. Now open WhatsApp, email or a notes app, press and hold the typing box and choose **Paste**",
+   "Read it once before you send it. Lens often gets numbers, names and handwriting wrong. Text printed in Hindi can be copied too",
+   "If the text comes out broken up, paste it into Gemini with the prompt below"
+  ],
+  "prompt": "I copied the text below from a printed page. Join the broken lines into clean paragraphs and fix the spelling mistakes. Do not add or remove anything. Where a word or number is unclear, put [?].\n\n[Paste the copied text here]",
+  "example": "A printed notice from school or a paragraph from a book, sent straight on WhatsApp without typing it out.",
+  "privacyNote": "The photo you take is sent to Google. Don't scan an Aadhaar card, PAN card, bank passbook, cheque or a screen with an OTP this way, and don't paste copied private text into an AI app."
+ }
+}

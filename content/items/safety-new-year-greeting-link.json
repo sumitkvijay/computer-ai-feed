@@ -1,0 +1,48 @@
+{
+ "id": "safety-new-year-greeting-link",
+ "type": "safety",
+ "publishAt": "2026-12-28",
+ "reviewBy": "2027-01-31",
+ "tags": [
+  "safety"
+ ],
+ "minutes": "2 min",
+ "hi": {
+  "label": "बधाई का लिंक",
+  "title": "\"Happy New Year\" वाला लिंक खोलने से पहले रुकें",
+  "hook": "\"अपने नाम का बधाई कार्ड बनाएँ\" वाला लिंक फ़ोन में जासूसी ऐप डाल सकता है",
+  "whatsHappening": "हर नए साल पर WhatsApp पर ऐसे मैसेज घूमते हैं: \"आपके लिए ख़ास बधाई, देखने के लिए यहाँ दबाएँ\" या \"अपने नाम और फ़ोटो वाला कार्ड बनाएँ\"। पिछले नए साल पर हैदराबाद और मुंबई की पुलिस ने इनके बारे में चेतावनी दी थी। लिंक खोलने पर एक **ऐप की फ़ाइल (APK)** डाउनलोड करवाई जाती है। यह ऐप फ़ोन के SMS और OTP पढ़ सकता है, और आपके WhatsApp से वही लिंक आपके सारे जान-पहचान वालों को भेज देता है। इसीलिए यह मैसेज अक्सर किसी **अपने के नंबर** से आता है, और लोग भरोसा कर लेते हैं।",
+  "howToSpot": [
+   "बधाई के साथ कोई लिंक हो और लिखा हो \"यहाँ दबाएँ\", \"अपना कार्ड बनाएँ\" या \"तोहफ़ा पाएँ\"",
+   "लिंक खोलने पर कोई फ़ाइल डाउनलोड होने लगे या फ़ोन पूछे \"इस ऐप को इंस्टॉल करें?\"",
+   "कार्ड दिखाने से पहले SMS, कॉन्टैक्ट या नोटिफ़िकेशन की इजाज़त माँगी जाए",
+   "मैसेज किसी अपने के नंबर से आया हो, पर उनके लिखने के ढंग जैसा न लगे, या एक साथ कई ग्रुप में आया हो"
+  ],
+  "whatToDo": [
+   "बधाई वाला लिंक न खोलें और WhatsApp से आई कोई ऐप फ़ाइल इंस्टॉल न करें। असली बधाई एक फ़ोटो या लिखा हुआ मैसेज होती है, ऐप नहीं",
+   "भेजने वाला अपना हो, तो उसे फ़ोन करके बता दें कि उसके नंबर से ऐसा लिंक जा रहा है",
+   "WhatsApp में **Settings > Account > Two-step verification** चालू करें और 6 अंकों का PIN रखें। यह PIN किसी को न बताएँ",
+   "ऐप इंस्टॉल हो गया हो, तो तुरंत इंटरनेट बंद करें, वह ऐप हटाएँ, बैंक को बताएँ और 1930 पर कॉल करें"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "Greeting link",
+  "title": "Pause before opening a \"Happy New Year\" link",
+  "hook": "A \"make a card with your name\" link can put a spying app on your phone",
+  "whatsHappening": "Every New Year, messages like these go round on WhatsApp: \"A special greeting for you, tap here to see it\" or \"Make a card with your name and photo\". Last New Year, police in Hyderabad and Mumbai warned people about them. When you open the link, you are made to download an **app file (APK)**. That app can read the SMS and OTPs on your phone, and it sends the same link from your WhatsApp to everyone you know. That is why the message often comes from the **number of someone close to you**, and people trust it.",
+  "howToSpot": [
+   "The greeting comes with a link and says \"tap here\", \"make your card\" or \"claim your gift\"",
+   "Opening the link starts a file download, or your phone asks \"Install this app?\"",
+   "You are asked to allow access to SMS, contacts or notifications before the card is shown",
+   "The message is from someone you know but doesn't sound like them, or it arrived in several groups at once"
+  ],
+  "whatToDo": [
+   "Don't open greeting links, and don't install any app file that arrives on WhatsApp. A real greeting is a picture or a written message, not an app",
+   "If the sender is someone you know, phone them and tell them this link is going out from their number",
+   "In WhatsApp, turn on **Settings > Account > Two-step verification** and set a 6-digit PIN. Never tell anyone this PIN",
+   "If the app did get installed, switch off the internet at once, remove the app, tell your bank and call 1930"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}

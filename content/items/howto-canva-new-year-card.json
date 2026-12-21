@@ -1,0 +1,44 @@
+{
+ "id": "howto-canva-new-year-card",
+ "type": "howto",
+ "publishAt": "2026-12-22",
+ "reviewBy": "2027-01-10",
+ "tags": [
+  "daily-life",
+  "writing"
+ ],
+ "minutes": "5 min",
+ "toolIds": [
+  "canva"
+ ],
+ "hi": {
+  "label": "बधाई कार्ड",
+  "title": "Canva में अपने नाम वाला नए साल का बधाई कार्ड बनाएँ",
+  "hook": "अनजान लिंक की ज़रूरत नहीं। मुफ़्त डिज़ाइन चुनिए, नाम लिखिए और WhatsApp पर भेज दीजिए",
+  "steps": [
+   "Play Store से **Canva** ऐप खोलें या ब्राउज़र में canva.com पर जाएँ, और Google खाते से मुफ़्त लॉगिन करें",
+   "ऊपर खोजने वाली जगह में **New Year card** लिखें और जो डिज़ाइन अच्छा लगे उसे दबाएँ। जिस डिज़ाइन पर ताज (👑) या **Pro** लिखा हो, वह पैसे वाला है; बिना ताज वाला चुनें",
+   "कार्ड पर लिखी लाइन को दबाएँ, पुराना लिखा मिटाएँ और नीचे वाला संदेश अपने नाम के साथ लिख दें",
+   "मन हो तो नीचे की पट्टी से अक्षरों का रंग या आकार बदल लें। कुछ बिगड़ जाए तो ऊपर वाला मुड़ा हुआ तीर (Undo) दबाएँ",
+   "ऊपर दाईं तरफ़ **ऊपर वाले तीर का बटन** दबाएँ और **Download** चुनें। कार्ड गैलरी में आ जाएगा, वहाँ से WhatsApp पर भेजें",
+   "Download पर पैसे माँगे जाएँ, तो डिज़ाइन में कोई पैसे वाली चीज़ है। कार्ड की जानकारी न भरें; वापस जाकर दूसरा मुफ़्त डिज़ाइन चुन लें"
+  ],
+  "prompt": "नया साल 2027 आपके घर ख़ुशियाँ, अच्छी सेहत और सुकून लेकर आए। नए साल की ढेरों शुभकामनाएँ! — [आपका नाम] और परिवार",
+  "example": "सुनहरे अक्षरों में \"Happy New Year 2027\" और उसके नीचे आपका अपना संदेश और नाम। ऐसा कार्ड जो परिवार के ग्रुप में सीधे भेजा जा सके।"
+ },
+ "en": {
+  "label": "Make a card",
+  "title": "Make your own New Year card with your name in Canva",
+  "hook": "No unknown links needed. Pick a free design, add your name and send it on WhatsApp",
+  "steps": [
+   "Open the **Canva** app from the Play Store, or go to canva.com in your browser, and sign in free with your Google account",
+   "Type **New Year card** in the search box at the top and tap a design you like. A design marked with a crown (👑) or **Pro** is paid; choose one without it",
+   "Tap the line of text on the card, erase the old words and type the message below with your own name",
+   "If you like, change the colour or size of the letters from the bar at the bottom. If something goes wrong, tap the curved arrow (Undo) at the top",
+   "Tap the **up-arrow button** at the top right and choose **Download**. The card is saved to your gallery; send it from there on WhatsApp",
+   "If Download asks for money, the design has a paid element in it. Don't enter card details; go back and pick another free design"
+  ],
+  "prompt": "May 2027 bring happiness, good health and peace to your home. Wishing you a very happy New Year! — [Your name] and family",
+  "example": "\"Happy New Year 2027\" in gold letters with your own message and name below it. A card you can send straight to the family group."
+ }
+}
