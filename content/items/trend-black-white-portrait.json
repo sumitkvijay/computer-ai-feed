@@ -1,0 +1,44 @@
+{
+ "id": "trend-black-white-portrait",
+ "type": "trend",
+ "publishAt": "2026-12-24",
+ "reviewBy": "2027-01-14",
+ "tags": [
+  "photo"
+ ],
+ "minutes": "2 min",
+ "toolIds": [
+  "chatgpt",
+  "gemini"
+ ],
+ "hi": {
+  "label": "ब्लैक-व्हाइट",
+  "title": "नाम के साथ ब्लैक-एंड-व्हाइट पोर्ट्रेट वाला AI ट्रेंड",
+  "hook": "काली पृष्ठभूमि, मैगज़ीन जैसी रोशनी और बगल में आपका नाम। Instagram पर यही चल रहा है",
+  "steps": [
+   "ChatGPT या Gemini ऐप खोलें",
+   "+ दबाकर अपनी एक साफ़ फ़ोटो जोड़ें, जिसमें चेहरे पर अच्छी रोशनी हो",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और [आपका नाम] की जगह अपना नाम इंग्लिश के बड़े अक्षरों में लिखें",
+   "तस्वीर में नाम की स्पेलिंग ज़रूर देखें, AI अक्सर अक्षर ग़लत कर देता है। ग़लत हो तो लिखें \"सिर्फ़ नाम ठीक करो\" और सही स्पेलिंग दोबारा दें",
+   "मुफ़्त प्लान में रोज़ कुछ ही तस्वीरें बनती हैं। न बने तो कुछ घंटे बाद दोबारा आज़माएँ"
+  ],
+  "prompt": "इस फ़ोटो वाले इंसान का ब्लैक-एंड-व्हाइट स्टूडियो पोर्ट्रेट बनाओ, जैसा किसी मैगज़ीन में छपता है। पृष्ठभूमि पूरी काली और सादी हो, रोशनी एक तरफ़ से पड़ रही हो। इंसान तस्वीर के दाएँ हिस्से में हो, कंधे थोड़े मुड़े हों और वह कैमरे की तरफ़ देख रहा हो। कपड़े सादे और गहरे रंग के हों। बाईं तरफ़ सफ़ेद, पतले, बड़े अक्षरों में सिर्फ़ यह नाम लिखो: [आपका नाम]। चेहरा, बाल और उम्र बिल्कुल फ़ोटो जैसी रहे, त्वचा को ज़्यादा चिकना मत करो। तस्वीर खड़ी (वर्टिकल) हो।",
+  "example": "काली पृष्ठभूमि पर आपकी ब्लैक-एंड-व्हाइट तस्वीर, जैसे किसी फ़िल्मी मैगज़ीन का पन्ना हो, और बगल में सफ़ेद अक्षरों में आपका नाम।",
+  "privacyNote": "सिर्फ़ अपनी फ़ोटो डालें, और दूसरों की फ़ोटो उनसे पूछकर। बच्चों की फ़ोटो न डालें। पूरा नाम लिखी तस्वीर सबके सामने पोस्ट करने से पहले सोच लें: चेहरा और नाम साथ होने से नकली प्रोफ़ाइल बनाना आसान हो जाता है। चाहें तो सिर्फ़ पहला नाम लिखें।"
+ },
+ "en": {
+  "label": "B&W portrait",
+  "title": "The black-and-white AI portrait trend with your name",
+  "hook": "Black backdrop, magazine-style light and your name beside you. It's all over Instagram",
+  "steps": [
+   "Open the ChatGPT or Gemini app",
+   "Tap + and add one clear photo of yourself, with good light on your face",
+   "Paste the prompt below and replace [YOUR NAME] with your own name in capital letters",
+   "Always check the spelling of the name in the picture; AI often gets letters wrong. If it's wrong, write \"fix only the name\" and give the correct spelling again",
+   "The free plan makes only a few pictures a day. If none comes, try again after a few hours"
+  ],
+  "prompt": "Make a black-and-white studio portrait of the person in this photo, like one printed in a magazine. Use a plain, fully black backdrop with light falling from one side. Place the person on the right of the frame, shoulders turned slightly, looking at the camera. Dress them in simple dark clothes. On the left, write only this name in thin white capital letters: [YOUR NAME]. Keep the face, hair and age exactly as in the photo and do not over-smooth the skin. Make the picture vertical.",
+  "example": "A black-and-white picture of you on a black backdrop, like a page from a film magazine, with your name beside you in white letters.",
+  "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Think before posting a picture with your full name in public: a face and a name together make a fake profile easier to build. You can write just your first name."
+ }
+}

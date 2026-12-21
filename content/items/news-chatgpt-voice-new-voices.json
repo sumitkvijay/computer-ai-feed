@@ -1,0 +1,29 @@
+{
+ "id": "news-chatgpt-voice-new-voices",
+ "type": "news",
+ "publishAt": "2026-12-25",
+ "reviewBy": "2027-01-08",
+ "tags": [
+  "news"
+ ],
+ "toolIds": [
+  "chatgpt"
+ ],
+ "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+ "hi": {
+  "label": "नई आवाज़ें",
+  "title": "मुफ़्त ChatGPT में बोलकर बात करना बेहतर हुआ, 15 नई आवाज़ें",
+  "hook": "नया वॉइस मॉडल मुफ़्त प्लान में भी आ रहा है। पर कैमरा दिखाकर बात करना अब भी पैसे वाला है",
+  "body": "18 दिसंबर 2026 को OpenAI ने ChatGPT की बोलकर बात करने वाली सुविधा (**Voice**) के लिए नया मॉडल **Live 1.2** शुरू किया। मुफ़्त और Go प्लान वालों को इसका हल्का रूप मिल रहा है, जिसमें सिर्फ़ बोलकर और सुनकर बातचीत होती है। यह वेबसाइट पर और Android ऐप, दोनों में चलता है। साथ में **15 नई आवाज़ें** जोड़ी गई हैं, जो मुफ़्त प्लान में भी मिलेंगी। ख़बरों के मुताबिक़ इनमें भारतीय लहजे में इंग्लिश बोलने वाली आवाज़ भी है। आज़माने के लिए ChatGPT ऐप में मुफ़्त लॉगिन करें, लिखने वाली जगह के पास **आवाज़ वाला बटन** दबाएँ और बोलना शुरू करें। आवाज़ बदलनी हो तो वॉइस मोड की सेटिंग में जाकर दूसरी आवाज़ चुन लें।",
+  "whyItMatters": "कैमरा दिखाकर या फ़ोन की स्क्रीन दिखाकर बात करना सिर्फ़ पैसे वाले Plus और Pro जैसे प्लान में है, मुफ़्त में नहीं। मुफ़्त प्लान में बोलकर बात करने की रोज़ की सीमा भी है; सीमा पूरी होने पर लिखकर बात करते रहें। यह अपडेट धीरे-धीरे पहुँच रहा है। नई आवाज़ें न दिखें, तो Play Store से ऐप अपडेट करें और कुछ दिन बाद फिर देखें। बोलते समय OTP, बैंक या आधार की जानकारी न बताएँ।",
+  "sourceName": "OpenAI Help Center"
+ },
+ "en": {
+  "label": "New voices",
+  "title": "Free ChatGPT voice chat gets better, with 15 new voices",
+  "hook": "The new voice model reaches the free plan too. Talking with the camera on is still paid",
+  "body": "On 18 December 2026, OpenAI began rolling out a new model called **Live 1.2** for **Voice**, the part of ChatGPT you talk to aloud. People on the free and Go plans are getting a lighter version of it that works by speaking and listening only. It runs on the website and in the Android app. OpenAI has also added **15 new voices**, and these come to the free plan as well. News reports say one of them speaks English with an Indian accent. To try it, sign in free in the ChatGPT app, tap the **voice button** next to the typing box and start speaking. To change the voice, open the settings in voice mode and pick another one.",
+  "whyItMatters": "Talking while showing your camera or your phone screen is only in paid plans such as Plus and Pro, not in the free one. The free plan also has a daily limit on voice chat; once you reach it, carry on by typing. The update is arriving gradually. If you can't see the new voices, update the app from the Play Store and look again in a few days. Don't say an OTP, bank details or Aadhaar details aloud to it.",
+  "sourceName": "OpenAI Help Center"
+ }
+}

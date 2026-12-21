@@ -1,0 +1,41 @@
+{
+ "id": "howto-family-party-games",
+ "type": "howto",
+ "publishAt": "2026-12-27",
+ "reviewBy": "2027-06-27",
+ "tags": [
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt",
+  "meta-ai"
+ ],
+ "hi": {
+  "label": "घर के खेल",
+  "title": "घर की पार्टी के लिए मज़ेदार खेल AI से पूछें",
+  "hook": "31 दिसंबर की रात हो या जन्मदिन, बच्चों से दादी तक सबके खेलने लायक़ खेल मिनटों में",
+  "steps": [
+   "Gemini, ChatGPT या WhatsApp में Meta AI खोलें",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और लोगों की गिनती, उम्र और समय अपने हिसाब से भरें",
+   "जो खेल पसंद आए, उस पर आगे पूछें, जैसे \"दूसरे खेल के लिए 20 आसान सवाल बना दो\" या \"इसे बुज़ुर्गों के लिए और आसान कर दो\"",
+   "खेल के नियम एक बार ख़ुद पढ़ लें। जो खेल आपके घर की जगह या मेहमानों के हिसाब से ठीक न लगे, उसकी जगह दूसरा माँग लें"
+  ],
+  "prompt": "हमारे घर पर [नए साल की] पार्टी है। कुल [12] लोग होंगे, उम्र [6 से 70] साल तक। ऐसे 6 मज़ेदार खेल बताओ जो एक कमरे में बैठकर खेले जा सकें और जिनमें घर की चीज़ों के अलावा कुछ न ख़रीदना पड़े। हर खेल के लिए लिखो: नाम, कैसे खेलना है (3-4 लाइन में), कितना समय लगेगा और कौन-सा सामान चाहिए। कोई खेल पैसों या दाँव वाला न हो। सरल हिंदी में लिखो।",
+  "example": "\"गाना पहचानो\", \"इशारों से फ़िल्म पहचानो\" या \"एक मिनट में सबसे ज़्यादा\" जैसे खेल, नियम और सामान की सूची के साथ।"
+ },
+ "en": {
+  "label": "Party games",
+  "title": "Ask AI for fun games for a party at home",
+  "hook": "New Year's Eve or a birthday: games everyone from kids to grandma can play, in minutes",
+  "steps": [
+   "Open Gemini, ChatGPT or Meta AI in WhatsApp",
+   "Paste the prompt below and fill in the number of people, their ages and the time to suit you",
+   "Ask more about a game you like, such as \"write 20 easy questions for the second game\" or \"make this easier for older people\"",
+   "Read the rules of each game yourself once. If a game doesn't suit your room or your guests, ask for another in its place"
+  ],
+  "prompt": "We are having a [New Year] party at home. There will be [12] people, aged [6 to 70]. Suggest 6 fun games that can be played sitting in one room and need nothing bought beyond things already in the house. For each game write: its name, how to play (in 3-4 lines), how long it takes and what is needed. No game should involve money or betting. Write in simple English.",
+  "example": "Games such as \"guess the song\", \"act out the film name\" or \"most in one minute\", each with its rules and a list of what you need."
+ }
+}

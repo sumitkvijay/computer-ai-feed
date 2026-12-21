@@ -1,0 +1,49 @@
+{
+ "id": "safety-ai-selfie-fake-loan",
+ "type": "safety",
+ "publishAt": "2026-12-23",
+ "reviewBy": "2027-06-23",
+ "tags": [
+  "safety",
+  "daily-life"
+ ],
+ "minutes": "3 min",
+ "hi": {
+  "label": "नकली लोन",
+  "title": "आपके नाम पर कोई और लोन न ले ले: आधार की कॉपी सँभालें",
+  "hook": "नकली आधार और AI से बने सेल्फ़ी वीडियो से 11 लोन लिए गए। जिनके नाम थे, उन्हें पता भी न था",
+  "whatsHappening": "18 दिसंबर 2026 की PTI की ख़बर के मुताबिक़ दिल्ली पुलिस ने तीन लोगों को पकड़ा है। आरोप है कि उन्होंने दूसरे लोगों की **चुराई हुई पहचान की जानकारी** से नकली आधार कार्ड बनाए, और AI से उनकी फ़ोटो बदलकर **नकली सेल्फ़ी वीडियो** तैयार किए। लोन देने वाले ऐप KYC (यानी पहचान की जाँच) में ऐसा ही वीडियो माँगते हैं। इस तरह 11 लोन लिए गए, कुल ₹22 लाख से ज़्यादा के। मामला तब खुला जब कई लोगों ने कहा कि उनके नाम पर ऐसे लोन दिख रहे हैं जो उन्होंने कभी लिए ही नहीं।",
+  "howToSpot": [
+   "कोई अनजान \"लोन एजेंट\" या \"KYC अपडेट\" वाला WhatsApp या कॉल पर आधार-PAN की फ़ोटो माँगे",
+   "कोई कहे कि वीडियो कॉल पर आइए या सेल्फ़ी वीडियो भेजिए: \"पलक झपकाइए, चेहरा दाएँ-बाएँ घुमाइए\"",
+   "ऐसे लोन की मंज़ूरी या किस्त का SMS आए जिसके लिए आपने कभी अर्ज़ी नहीं दी",
+   "वसूली वाले किसी ऐसे लोन के लिए फ़ोन करें जो आपने लिया ही नहीं"
+  ],
+  "whatToDo": [
+   "आधार, PAN की फ़ोटो या अपना सेल्फ़ी वीडियो किसी अनजान नंबर, लिंक या ऐप को न भेजें",
+   "जहाँ आधार की कॉपी देना ज़रूरी हो, वहाँ **Masked Aadhaar** दें, जिसमें सिर्फ़ आख़िरी 4 अंक दिखते हैं। यह UIDAI की साइट myaadhaar.uidai.gov.in से मुफ़्त मिलता है",
+   "आपके नाम पर अनजान लोन निकले, तो उस कंपनी को तुरंत **लिखकर** बताएँ कि यह आपने नहीं लिया। फ़ोन करने वाले को \"सेटलमेंट\" के पैसे न दें",
+   "तुरंत 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें, और शिकायत का नंबर सँभालकर रखें"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "Fake loan",
+  "title": "Don't let someone take a loan in your name",
+  "hook": "Forged Aadhaar cards and AI-made selfie videos got 11 loans. The real people never knew",
+  "whatsHappening": "According to a PTI report of 18 December 2026, Delhi Police have arrested three men. They are accused of using other people's **stolen identity details** to make forged Aadhaar cards, and of using AI to alter photos and create **fake selfie videos**. Loan apps ask for just such a video during KYC, which is the identity check. In this way 11 loans were taken, worth more than ₹22 lakh in all. The case came to light when several people said loans they had never applied for were showing in their names.",
+  "howToSpot": [
+   "An unknown \"loan agent\" or \"KYC update\" caller asks for photos of your Aadhaar or PAN on WhatsApp or a call",
+   "Someone asks you to join a video call or send a selfie video: \"blink, turn your face left and right\"",
+   "You get an SMS about a loan approval or an instalment for a loan you never applied for",
+   "Recovery agents call about a loan you never took"
+  ],
+  "whatToDo": [
+   "Never send photos of your Aadhaar or PAN, or a selfie video, to an unknown number, link or app",
+   "Where you truly must give an Aadhaar copy, give a **Masked Aadhaar**, which shows only the last 4 digits. It is free from UIDAI's site, myaadhaar.uidai.gov.in",
+   "If an unknown loan turns up in your name, tell that company **in writing** straight away that you did not take it. Don't pay \"settlement\" money to a caller",
+   "Call 1930 at once or report it on cybercrime.gov.in, and keep the complaint number safe"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}
