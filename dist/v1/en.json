@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
  "minAppVersionCode": 1,
- "generatedAt": "2026-12-14T05:18:40Z",
+ "generatedAt": "2026-12-21T05:20:00Z",
  "stories": [
-  "howto-photos-recap-2026",
-  "safety-relative-abroad-arrest-call",
-  "howto-write-polite-email",
-  "news-whatsapp-scam-alert",
-  "howto-listen-to-web-page",
-  "trend-new-year-ai-photo",
-  "howto-spreadsheet-formula-help"
+  "howto-canva-new-year-card",
+  "safety-ai-selfie-fake-loan",
+  "trend-black-white-portrait",
+  "news-chatgpt-voice-new-voices",
+  "howto-lens-copy-text",
+  "howto-family-party-games",
+  "safety-new-year-greeting-link"
  ],
- "featured": "howto-photos-recap-2026",
+ "featured": "howto-canva-new-year-card",
  "tasks": [
   {
    "id": "writing",
@@ -163,6 +163,189 @@
   }
  ],
  "items": [
+  {
+   "id": "safety-new-year-greeting-link",
+   "type": "safety",
+   "publishAt": "2026-12-28",
+   "reviewBy": "2027-01-31",
+   "tags": [
+    "safety"
+   ],
+   "minutes": "2 min",
+   "label": "Greeting link",
+   "title": "Pause before opening a \"Happy New Year\" link",
+   "hook": "A \"make a card with your name\" link can put a spying app on your phone",
+   "whatsHappening": "Every New Year, messages like these go round on WhatsApp: \"A special greeting for you, tap here to see it\" or \"Make a card with your name and photo\". Last New Year, police in Hyderabad and Mumbai warned people about them. When you open the link, you are made to download an **app file (APK)**. That app can read the SMS and OTPs on your phone, and it sends the same link from your WhatsApp to everyone you know. That is why the message often comes from the **number of someone close to you**, and people trust it.",
+   "howToSpot": [
+    "The greeting comes with a link and says \"tap here\", \"make your card\" or \"claim your gift\"",
+    "Opening the link starts a file download, or your phone asks \"Install this app?\"",
+    "You are asked to allow access to SMS, contacts or notifications before the card is shown",
+    "The message is from someone you know but doesn't sound like them, or it arrived in several groups at once"
+   ],
+   "whatToDo": [
+    "Don't open greeting links, and don't install any app file that arrives on WhatsApp. A real greeting is a picture or a written message, not an app",
+    "If the sender is someone you know, phone them and tell them this link is going out from their number",
+    "In WhatsApp, turn on **Settings > Account > Two-step verification** and set a 6-digit PIN. Never tell anyone this PIN",
+    "If the app did get installed, switch off the internet at once, remove the app, tell your bank and call 1930"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-family-party-games",
+   "type": "howto",
+   "publishAt": "2026-12-27",
+   "reviewBy": "2027-06-27",
+   "tags": [
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt",
+    "meta-ai"
+   ],
+   "label": "Party games",
+   "title": "Ask AI for fun games for a party at home",
+   "hook": "New Year's Eve or a birthday: games everyone from kids to grandma can play, in minutes",
+   "steps": [
+    "Open Gemini, ChatGPT or Meta AI in WhatsApp",
+    "Paste the prompt below and fill in the number of people, their ages and the time to suit you",
+    "Ask more about a game you like, such as \"write 20 easy questions for the second game\" or \"make this easier for older people\"",
+    "Read the rules of each game yourself once. If a game doesn't suit your room or your guests, ask for another in its place"
+   ],
+   "prompt": "We are having a [New Year] party at home. There will be [12] people, aged [6 to 70]. Suggest 6 fun games that can be played sitting in one room and need nothing bought beyond things already in the house. For each game write: its name, how to play (in 3-4 lines), how long it takes and what is needed. No game should involve money or betting. Write in simple English.",
+   "example": "Games such as \"guess the song\", \"act out the film name\" or \"most in one minute\", each with its rules and a list of what you need."
+  },
+  {
+   "id": "howto-lens-copy-text",
+   "type": "howto",
+   "publishAt": "2026-12-26",
+   "reviewBy": "2027-06-26",
+   "tags": [
+    "writing",
+    "study"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "google-lens",
+    "gemini"
+   ],
+   "label": "Copy text",
+   "title": "Copy printed text from paper to your phone with Lens",
+   "hook": "Don't retype a book page or a printed notice. Point the camera and copy the words",
+   "steps": [
+    "Open the Google app and tap the camera button (Lens) in the search bar",
+    "Hold the camera flat over the paper in good light and tap the round button to take a photo",
+    "In the photo, press the first word of the part you want and drag your finger to the last word. If you see **Select all**, tap it to choose all the text at once",
+    "Tap **Copy** at the bottom. Now open WhatsApp, email or a notes app, press and hold the typing box and choose **Paste**",
+    "Read it once before you send it. Lens often gets numbers, names and handwriting wrong. Text printed in Hindi can be copied too",
+    "If the text comes out broken up, paste it into Gemini with the prompt below"
+   ],
+   "prompt": "I copied the text below from a printed page. Join the broken lines into clean paragraphs and fix the spelling mistakes. Do not add or remove anything. Where a word or number is unclear, put [?].\n\n[Paste the copied text here]",
+   "example": "A printed notice from school or a paragraph from a book, sent straight on WhatsApp without typing it out.",
+   "privacyNote": "The photo you take is sent to Google. Don't scan an Aadhaar card, PAN card, bank passbook, cheque or a screen with an OTP this way, and don't paste copied private text into an AI app."
+  },
+  {
+   "id": "news-chatgpt-voice-new-voices",
+   "type": "news",
+   "publishAt": "2026-12-25",
+   "reviewBy": "2027-01-08",
+   "tags": [
+    "news"
+   ],
+   "toolIds": [
+    "chatgpt"
+   ],
+   "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "label": "New voices",
+   "title": "Free ChatGPT voice chat gets better, with 15 new voices",
+   "hook": "The new voice model reaches the free plan too. Talking with the camera on is still paid",
+   "body": "On 18 December 2026, OpenAI began rolling out a new model called **Live 1.2** for **Voice**, the part of ChatGPT you talk to aloud. People on the free and Go plans are getting a lighter version of it that works by speaking and listening only. It runs on the website and in the Android app. OpenAI has also added **15 new voices**, and these come to the free plan as well. News reports say one of them speaks English with an Indian accent. To try it, sign in free in the ChatGPT app, tap the **voice button** next to the typing box and start speaking. To change the voice, open the settings in voice mode and pick another one.",
+   "whyItMatters": "Talking while showing your camera or your phone screen is only in paid plans such as Plus and Pro, not in the free one. The free plan also has a daily limit on voice chat; once you reach it, carry on by typing. The update is arriving gradually. If you can't see the new voices, update the app from the Play Store and look again in a few days. Don't say an OTP, bank details or Aadhaar details aloud to it.",
+   "sourceName": "OpenAI Help Center"
+  },
+  {
+   "id": "trend-black-white-portrait",
+   "type": "trend",
+   "publishAt": "2026-12-24",
+   "reviewBy": "2027-01-14",
+   "tags": [
+    "photo"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "chatgpt",
+    "gemini"
+   ],
+   "label": "B&W portrait",
+   "title": "The black-and-white AI portrait trend with your name",
+   "hook": "Black backdrop, magazine-style light and your name beside you. It's all over Instagram",
+   "steps": [
+    "Open the ChatGPT or Gemini app",
+    "Tap + and add one clear photo of yourself, with good light on your face",
+    "Paste the prompt below and replace [YOUR NAME] with your own name in capital letters",
+    "Always check the spelling of the name in the picture; AI often gets letters wrong. If it's wrong, write \"fix only the name\" and give the correct spelling again",
+    "The free plan makes only a few pictures a day. If none comes, try again after a few hours"
+   ],
+   "prompt": "Make a black-and-white studio portrait of the person in this photo, like one printed in a magazine. Use a plain, fully black backdrop with light falling from one side. Place the person on the right of the frame, shoulders turned slightly, looking at the camera. Dress them in simple dark clothes. On the left, write only this name in thin white capital letters: [YOUR NAME]. Keep the face, hair and age exactly as in the photo and do not over-smooth the skin. Make the picture vertical.",
+   "example": "A black-and-white picture of you on a black backdrop, like a page from a film magazine, with your name beside you in white letters.",
+   "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Think before posting a picture with your full name in public: a face and a name together make a fake profile easier to build. You can write just your first name."
+  },
+  {
+   "id": "safety-ai-selfie-fake-loan",
+   "type": "safety",
+   "publishAt": "2026-12-23",
+   "reviewBy": "2027-06-23",
+   "tags": [
+    "safety",
+    "daily-life"
+   ],
+   "minutes": "3 min",
+   "label": "Fake loan",
+   "title": "Don't let someone take a loan in your name",
+   "hook": "Forged Aadhaar cards and AI-made selfie videos got 11 loans. The real people never knew",
+   "whatsHappening": "According to a PTI report of 18 December 2026, Delhi Police have arrested three men. They are accused of using other people's **stolen identity details** to make forged Aadhaar cards, and of using AI to alter photos and create **fake selfie videos**. Loan apps ask for just such a video during KYC, which is the identity check. In this way 11 loans were taken, worth more than ₹22 lakh in all. The case came to light when several people said loans they had never applied for were showing in their names.",
+   "howToSpot": [
+    "An unknown \"loan agent\" or \"KYC update\" caller asks for photos of your Aadhaar or PAN on WhatsApp or a call",
+    "Someone asks you to join a video call or send a selfie video: \"blink, turn your face left and right\"",
+    "You get an SMS about a loan approval or an instalment for a loan you never applied for",
+    "Recovery agents call about a loan you never took"
+   ],
+   "whatToDo": [
+    "Never send photos of your Aadhaar or PAN, or a selfie video, to an unknown number, link or app",
+    "Where you truly must give an Aadhaar copy, give a **Masked Aadhaar**, which shows only the last 4 digits. It is free from UIDAI's site, myaadhaar.uidai.gov.in",
+    "If an unknown loan turns up in your name, tell that company **in writing** straight away that you did not take it. Don't pay \"settlement\" money to a caller",
+    "Call 1930 at once or report it on cybercrime.gov.in, and keep the complaint number safe"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-canva-new-year-card",
+   "type": "howto",
+   "publishAt": "2026-12-22",
+   "reviewBy": "2027-01-10",
+   "tags": [
+    "daily-life",
+    "writing"
+   ],
+   "minutes": "5 min",
+   "toolIds": [
+    "canva"
+   ],
+   "label": "Make a card",
+   "title": "Make your own New Year card with your name in Canva",
+   "hook": "No unknown links needed. Pick a free design, add your name and send it on WhatsApp",
+   "steps": [
+    "Open the **Canva** app from the Play Store, or go to canva.com in your browser, and sign in free with your Google account",
+    "Type **New Year card** in the search box at the top and tap a design you like. A design marked with a crown (👑) or **Pro** is paid; choose one without it",
+    "Tap the line of text on the card, erase the old words and type the message below with your own name",
+    "If you like, change the colour or size of the letters from the bar at the bottom. If something goes wrong, tap the curved arrow (Undo) at the top",
+    "Tap the **up-arrow button** at the top right and choose **Download**. The card is saved to your gallery; send it from there on WhatsApp",
+    "If Download asks for money, the design has a paid element in it. Don't enter card details; go back and pick another free design"
+   ],
+   "prompt": "May 2027 bring happiness, good health and peace to your home. Wishing you a very happy New Year! — [Your name] and family",
+   "example": "\"Happy New Year 2027\" in gold letters with your own message and name below it. A card you can send straight to the family group."
+  },
   {
    "id": "howto-spreadsheet-formula-help",
    "type": "howto",
@@ -1549,62 +1732,6 @@
    "privacyNote": "Don't upload private or embarrassing photos of anyone to check them. If you see one, don't forward it; report it on cybercrime.gov.in."
   },
   {
-   "id": "trend-ai-rangoli-design",
-   "type": "trend",
-   "publishAt": "2026-10-24",
-   "reviewBy": "2026-11-21",
-   "tags": [
-    "photo",
-    "daily-life"
-   ],
-   "minutes": "2 min",
-   "toolIds": [
-    "gemini",
-    "chatgpt"
-   ],
-   "label": "AI rangoli",
-   "title": "Get a fresh rangoli design from AI this Diwali",
-   "hook": "Tell AI your favourite colours and it draws a rangoli design for you",
-   "steps": [
-    "Open Gemini or ChatGPT",
-    "Paste the prompt below and fill in your colours and shape",
-    "Too hard? Write \"make it simpler, so children can do it\"",
-    "Download the picture and copy the design onto your floor"
-   ],
-   "prompt": "Make a picture of a Diwali rangoli design, seen from above. Colours: [for example red, yellow, green]. Shape: [round / flower / peacock]. Keep the design simple enough to make by hand at home. Add small diyas around the edges.",
-   "example": "A colourful round rangoli seen from above, with diyas around it, that you can copy at home."
-  },
-  {
-   "id": "howto-festive-wishes-whatsapp",
-   "type": "howto",
-   "publishAt": "2026-10-23",
-   "reviewBy": "2026-11-20",
-   "tags": [
-    "writing",
-    "daily-life"
-   ],
-   "minutes": "2 min",
-   "toolIds": [
-    "meta-ai",
-    "gemini"
-   ],
-   "relatedLesson": {
-    "courseId": "ai-tools-basics",
-    "lessonId": "L07"
-   },
-   "label": "Diwali wishes",
-   "title": "Write Diwali wishes with Meta AI in WhatsApp",
-   "hook": "Warm messages for family, friends and customers, each one different",
-   "steps": [
-    "Open WhatsApp and tap the blue-purple ring (Meta AI) in your chat list",
-    "Paste the prompt below and fill in who the message is for",
-    "Long-press the message you like and copy it",
-    "Paste it into your family or customer chats and send"
-   ],
-   "prompt": "Write 3 short, warm Diwali wishes in simple English, each 2 to 3 lines long. They are for [who: for example my relatives / friends / customers of my grocery shop]. End each message with my name [name]. Add a few emojis.",
-   "example": "\"May the light of the diyas fill your home with joy. Happy Diwali to you and your family! 🪔 - Ramesh\""
-  },
-  {
    "id": "safety-fake-ai-filter-links",
    "type": "safety",
    "publishAt": "2026-10-21",
@@ -1635,37 +1762,6 @@
     "Call 1930 or report it on cybercrime.gov.in"
    ],
    "helpline": "1930 / cybercrime.gov.in"
-  },
-  {
-   "id": "trend-festive-photo-portrait",
-   "type": "trend",
-   "publishAt": "2026-10-20",
-   "reviewBy": "2026-11-17",
-   "tags": [
-    "photo"
-   ],
-   "minutes": "3 min",
-   "toolIds": [
-    "gemini",
-    "chatgpt"
-   ],
-   "relatedLesson": {
-    "courseId": "ai-tools-basics",
-    "lessonId": "L13"
-   },
-   "label": "Festive photo",
-   "title": "Make a festive Dussehra-Diwali AI photo",
-   "hook": "Turn one photo into a festive picture full of diyas and lights",
-   "steps": [
-    "Open the Gemini or ChatGPT app",
-    "Tap + and add one clear photo where your face is easy to see",
-    "Paste the prompt below and send",
-    "Not happy? Write \"keep my face the same, just make the lights softer\"",
-    "Download it and put it on your WhatsApp status"
-   ],
-   "prompt": "Use this photo to make a beautiful [Dussehra / Diwali] portrait of me. Keep my face exactly the same. Show me in traditional clothes, with lit diyas, marigold flowers and a soft golden glow behind me. Write \"[Happy Dussehra / Happy Diwali]\" in elegant letters at the bottom.",
-   "example": "A festive portrait of you in the glow of diyas, with \"Happy Diwali\" written below.",
-   "privacyNote": "Upload only your own photo, or someone else's with their permission. Use only well-known apps like Gemini or ChatGPT. Never upload photos to unknown \"free AI photo filter\" links."
   },
   {
    "id": "howto-ai-birthday-song",
