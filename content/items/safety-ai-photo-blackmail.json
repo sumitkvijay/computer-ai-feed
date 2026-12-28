@@ -1,0 +1,49 @@
+{
+ "id": "safety-ai-photo-blackmail",
+ "type": "safety",
+ "publishAt": "2027-01-03",
+ "reviewBy": "2027-07-03",
+ "tags": [
+  "safety",
+  "photo"
+ ],
+ "minutes": "3 min",
+ "hi": {
+  "label": "फ़ोटो की धमकी",
+  "title": "AI से बनी नकली फ़ोटो की धमकी मिले तो पैसे न भेजें",
+  "hook": "ग़लती आपकी नहीं, धमकी देने वाले की है। घबराएँ नहीं, सबूत रखें और शिकायत करें",
+  "whatsHappening": "ठग किसी की आम फ़ोटो या वीडियो कॉल का स्क्रीनशॉट लेकर AI से **नकली, शर्मिंदा करने वाली तस्वीर** बना देते हैं। फिर धमकी देते हैं: \"पैसे भेजो, नहीं तो सबको भेज दूँगा\"। जून 2026 में दिल्ली पुलिस ने ऐसे ही एक आदमी को पकड़ा। पुलिस के मुताबिक़ वह **नौकरी देने वाला बनकर** लड़कियों को वीडियो कॉल पर बुलाता था और उसी कॉल के स्क्रीनशॉट से नकली तस्वीरें बनाता था। एक परिवार ने पैसे दे दिए, तो उसने बाद में **फिर पैसे माँगे**। 27 दिसंबर को सरकार ने भी ऐसी धमकियों से सावधान किया है।",
+  "howToSpot": [
+   "नौकरी या दोस्ती के नाम पर कोई अनजान व्यक्ति जल्दी से वीडियो कॉल करने को कहे",
+   "ऐसी तस्वीर भेजी जाए जो आपने कभी खिंचवाई ही नहीं",
+   "तुरंत पैसे माँगे जाएँ और घड़ी दिखाई जाए: \"एक घंटे में भेजो\"",
+   "कहा जाए कि घर वालों या पुलिस को मत बताना"
+  ],
+  "whatToDo": [
+   "पैसे न भेजें। पैसे देने से धमकी रुकती नहीं, माँग और बढ़ सकती है",
+   "चैट, नंबर, प्रोफ़ाइल और QR कोड के **स्क्रीनशॉट** रख लें, फिर उसे ब्लॉक करें और ऐप में **Report** करें",
+   "घर के किसी भरोसेमंद बड़े को तुरंत बताएँ। बच्चा आकर बताए तो उसे डाँटें नहीं, उसका साथ दें",
+   "**cybercrime.gov.in** पर शिकायत करें। पैसे जा चुके हों तो 1930 पर कॉल करें। महिलाएँ 181 और बच्चे 1098 पर भी मदद ले सकते हैं"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "Photo threat",
+  "title": "Threatened with a fake AI photo? Don't send money",
+  "hook": "The person making the threat is at fault, not you. Stay calm, keep proof and report it",
+  "whatsHappening": "Scammers take an ordinary photo of someone, or a screenshot from a video call, and use AI to turn it into a **fake, embarrassing picture**. Then comes the threat: \"Send money or I will send this to everyone\". In June 2026, Delhi Police arrested a man over exactly this. Police said he **posed as someone offering jobs**, got young women onto video calls and made fake pictures from screenshots of those calls. One family paid him, and he later **came back asking for more**. On 27 December the government also warned people about threats like these.",
+  "howToSpot": [
+   "A stranger offering a job or friendship pushes you to get on a video call quickly",
+   "You are sent a picture of yourself that was never taken",
+   "They want money right away and set a deadline: \"Send it within an hour\"",
+   "They tell you not to tell your family or the police"
+  ],
+  "whatToDo": [
+   "Don't send money. Paying does not end the threats, and the demands can grow",
+   "Take **screenshots** of the chat, number, profile and QR code, then block the person and **Report** them in the app",
+   "Tell an older person you trust at home straight away. If a child comes to you with this, don't scold them; stand by them",
+   "Report it on **cybercrime.gov.in**. If money has already gone, call 1930. Women can also call 181 and children 1098 for help"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}

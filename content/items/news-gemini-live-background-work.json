@@ -1,0 +1,29 @@
+{
+ "id": "news-gemini-live-background-work",
+ "type": "news",
+ "publishAt": "2026-12-31",
+ "reviewBy": "2027-01-14",
+ "tags": [
+  "news"
+ ],
+ "toolIds": [
+  "gemini"
+ ],
+ "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+ "hi": {
+  "label": "Live अपडेट",
+  "title": "Gemini Live अब फ़ोन लॉक होने पर भी काम पूरा करता है",
+  "hook": "बोलकर काम बताइए और बात ख़त्म कर दीजिए। काम हो जाने पर नोटिफ़िकेशन आ जाएगा",
+  "body": "14 दिसंबर 2026 को Google ने **Gemini Live** का बड़ा अपडेट शुरू किया। Live यानी Gemini से फ़ोन की तरह बोलकर बात करना। अब आप एक ही बातचीत में कई काम बता सकते हैं, जैसे \"दो अच्छे फ़्रिज की तुलना करके लिख दो और एक ईमेल का मसौदा भी बना दो\"। बात बंद करने या **फ़ोन लॉक करने के बाद भी** Gemini काम करता रहता है और पूरा होने पर नोटिफ़िकेशन भेजता है। Google के मुताबिक़ यह अपडेट Android पर **मुफ़्त** है और 70 से ज़्यादा भाषाओं और बोलियों में चलता है। यह 18 साल या उससे बड़े लोगों के लिए है। आज़माने के लिए Gemini ऐप खोलें और **Live** बटन दबाएँ।",
+  "whyItMatters": "जिन्हें टाइप करना मुश्किल लगता है, वे अब बोलकर भी लंबा काम करवा सकते हैं। Gmail, Calendar या Docs वाले काम के लिए उन्हें Gemini से जोड़ना पड़ता है; ज़रूरत न हो तो न जोड़ें। Google कहता है कि ईमेल भेजने से पहले Gemini आपसे पूछेगा। फिर भी \"हाँ\" कहने से पहले ख़ुद पढ़ लें, क्योंकि AI ग़लती कर सकता है। कुछ फ़ीचर पैसे वाले प्लान में हो सकते हैं। अपडेट धीरे-धीरे पहुँच रहा है, न दिखे तो Play Store से ऐप अपडेट करें। बोलते समय OTP, बैंक या आधार की जानकारी न बताएँ।",
+  "sourceName": "Google"
+ },
+ "en": {
+  "label": "Live update",
+  "title": "Gemini Live now finishes jobs after you lock your phone",
+  "hook": "Say what you need, then end the chat. You get a notification when the work is done",
+  "body": "On 14 December 2026, Google began rolling out a big update to **Gemini Live**, the part of Gemini you talk to aloud, like a phone call. You can now ask for several things in one conversation, such as \"compare two good fridges and write it down, and draft an email too\". Gemini keeps working **even after you end the chat or lock your phone**, and sends a notification when it is done. Google says the update is **free** on Android and works in more than 70 languages and dialects. It is for people aged 18 and over. To try it, open the Gemini app and tap the **Live** button.",
+  "whyItMatters": "If typing is hard for you, you can now get longer jobs done by speaking. Jobs that use Gmail, Calendar or Docs need those apps connected to Gemini; if you don't need that, don't connect them. Google says Gemini will ask you before it sends an email. Still, read it yourself before you say yes, because AI makes mistakes. Some features may need a paid plan. The update is arriving gradually, so if you don't see it, update the app from the Play Store. Don't say an OTP, bank details or Aadhaar details aloud to it.",
+  "sourceName": "Google"
+ }
+}

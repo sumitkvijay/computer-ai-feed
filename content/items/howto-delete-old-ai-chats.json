@@ -1,0 +1,47 @@
+{
+ "id": "howto-delete-old-ai-chats",
+ "type": "howto",
+ "publishAt": "2027-01-01",
+ "reviewBy": "2027-07-01",
+ "tags": [
+  "safety",
+  "daily-life"
+ ],
+ "minutes": "4 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "चैट मिटाएँ",
+  "title": "Gemini और ChatGPT की पुरानी चैट मिटाएँ",
+  "hook": "साल भर AI से क्या-क्या पूछा, सब वहीं पड़ा है। नए साल में थोड़ी सफ़ाई कर लें",
+  "steps": [
+   "**Gemini:** ऐप में Menu खोलें, अपने नाम वाला गोल निशान दबाएँ और **Gemini History** चुनें",
+   "किसी एक बात के आगे मिटाने का निशान दबाएँ। सब हटाना हो तो **Delete** दबाकर **All time** चुनें",
+   "**ChatGPT:** बाईं तरफ़ की लिस्ट खोलें, चैट के नाम को दबाकर रखें और **Delete** चुनें",
+   "मिटाई हुई चैट वापस नहीं आती। कोई काम की चीज़ हो तो पहले उसे कॉपी करके कहीं और रख लें",
+   "आगे कोई निजी बात पूछनी हो तो **Temporary chat** चुनें। यह चैट आपकी लिस्ट में नहीं जुड़ती",
+   "आख़िर में नीचे वाला सवाल पूछकर देखें कि AI को आपके बारे में क्या याद है"
+  ],
+  "prompt": "तुम मेरे बारे में क्या-क्या जानते हो? जो भी याद रखा है, उसकी आसान हिंदी में एक छोटी सूची बनाओ। हर बात के साथ बताओ कि उसे मिटाने के लिए मुझे क्या करना होगा। अगर कुछ याद नहीं रखा है, तो साफ़ बता दो। अंदाज़े से कुछ मत लिखना।",
+  "example": "\"आप हिंदी में जवाब पसंद करते हैं, आपकी बेटी छठी क्लास में है\" जैसी सूची। जो बात न रखनी हो, उसे हटा सकते हैं।",
+  "privacyNote": "चैट आपकी लिस्ट से तुरंत हट जाती है, पर कंपनी के कंप्यूटर से पूरी तरह हटने में समय लगता है। ChatGPT इसके लिए 30 दिन तक का समय बताता है, और कुछ मामलों में डेटा ज़्यादा भी रखा जा सकता है। इसलिए आधार, PAN, बैंक या OTP की जानकारी AI को कभी न दें।"
+ },
+ "en": {
+  "label": "Clear chats",
+  "title": "Clear your old Gemini and ChatGPT chats",
+  "hook": "A year of questions to AI is still sitting there. Start the new year with a tidy-up",
+  "steps": [
+   "**Gemini:** open Menu in the app, tap your profile picture or initial and choose **Gemini History**",
+   "Tap the delete option next to any one item. To remove everything, tap **Delete** and choose **All time**",
+   "**ChatGPT:** open the list on the left, press and hold a chat's name and choose **Delete**",
+   "A deleted chat cannot be brought back. If something in it is useful, copy it somewhere else first",
+   "Next time you want to ask something private, choose **Temporary chat**. It is not added to your list of chats",
+   "Finally, ask the question below to see what the AI remembers about you"
+  ],
+  "prompt": "What do you know about me? Make a short list, in simple English, of everything you have remembered. For each point, tell me what I need to do to delete it. If you have not remembered anything, say so clearly. Do not guess.",
+  "example": "A list such as \"You like answers in Hindi; your daughter is in Class 6\". You can then remove anything you don't want kept.",
+  "privacyNote": "A chat leaves your list at once, but clearing it fully from the company's computers takes time. ChatGPT says up to 30 days, and some data can be kept longer in certain cases. So never give AI your Aadhaar, PAN, bank or OTP details in the first place."
+ }
+}

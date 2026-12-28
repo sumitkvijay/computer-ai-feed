@@ -1,0 +1,48 @@
+{
+ "id": "safety-fake-customer-care-number",
+ "type": "safety",
+ "publishAt": "2026-12-30",
+ "reviewBy": "2027-06-30",
+ "tags": [
+  "safety"
+ ],
+ "minutes": "2 min",
+ "hi": {
+  "label": "नकली हेल्पलाइन",
+  "title": "कस्टमर केयर का नंबर सर्च करके सीधे फ़ोन न लगाएँ",
+  "hook": "सर्च में दिखा नंबर ठग का भी हो सकता है। सरकार ने 27 दिसंबर को फिर सावधान किया",
+  "whatsHappening": "रिफ़ंड अटक गया या पार्सल नहीं आया, तो हम झट से इंटरनेट पर कस्टमर केयर का नंबर ढूँढते हैं। ठग इसी का फ़ायदा उठाते हैं। वे वेबसाइट, सोशल मीडिया और सर्च में **अपना नंबर कंपनी के नाम से** डाल देते हैं। 27 दिसंबर 2026 को सरकार (MeitY) ने भी लोगों को बताया कि नंबर खोजने वाला सीधे ठग तक पहुँच सकता है। **AI से पूछा हुआ नंबर भी ग़लत हो सकता है**, क्योंकि AI इंटरनेट पर लिखी बातों से ही जवाब बनाता है। यहाँ फ़ोन आप ख़ुद लगाते हैं, इसलिए शक भी कम होता है।",
+  "howToSpot": [
+   "नंबर किसी अनजान वेबसाइट, सोशल मीडिया के कमेंट या AI के जवाब से मिला हो, कंपनी के ऐप से नहीं",
+   "फ़ोन पर OTP, UPI PIN, कार्ड का नंबर या CVV माँगा जाए",
+   "कहा जाए कि मदद के लिए स्क्रीन दिखाने वाला ऐप डालें या WhatsApp पर आई फ़ाइल खोलें",
+   "\"रिफ़ंड पाने के लिए\" पहले थोड़े पैसे भेजने, QR स्कैन करने या PIN डालने को कहा जाए"
+  ],
+  "whatToDo": [
+   "नंबर सिर्फ़ कंपनी के **अपने ऐप के Help** से, बिल से या बैंक कार्ड के पीछे से लें",
+   "AI या सर्च से नंबर मिला हो, तो फ़ोन लगाने से पहले उसे कंपनी के ऐप या असली वेबसाइट से मिला लें",
+   "OTP या PIN माँगते ही फ़ोन काट दें। पैसे **पाने** के लिए UPI PIN कभी नहीं डालना पड़ता",
+   "पैसे कट गए हों, तो तुरंत 1930 पर कॉल करें और बैंक को बताएँ। नंबर और स्क्रीनशॉट सँभालकर रखें"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ },
+ "en": {
+  "label": "Fake helpline",
+  "title": "Don't just search for a customer care number and call it",
+  "hook": "The number in your search may be a scammer's. The government warned again on 27 December",
+  "whatsHappening": "A refund is stuck or a parcel is late, so you quickly look up the customer care number online. Scammers count on that. They put **their own number under a company's name** on websites, social media and search listings. On 27 December 2026 the government (the IT ministry, MeitY) also warned that people looking up a contact number may reach a fraudster instead. **A number given by AI can be wrong too**, because AI builds its answers from what is written on the internet. And since you are the one who made the call, you are less likely to be suspicious.",
+  "howToSpot": [
+   "The number came from an unknown website, a social media comment or an AI answer, not from the company's app",
+   "The person on the phone asks for an OTP, UPI PIN, card number or CVV",
+   "You are told to install a screen-sharing app or open a file sent on WhatsApp so they can \"help\"",
+   "To \"get your refund\" you must first send a little money, scan a QR code or enter your PIN"
+  ],
+  "whatToDo": [
+   "Take the number only from **Help in the company's own app**, from your bill or from the back of your bank card",
+   "If AI or a search gave you the number, match it with the company's app or real website before you call",
+   "Hang up the moment they ask for an OTP or PIN. You never need to enter a UPI PIN to **receive** money",
+   "If money has gone, call 1930 at once and tell your bank. Keep the number and screenshots safe"
+  ],
+  "helpline": "1930 / cybercrime.gov.in"
+ }
+}

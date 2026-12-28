@@ -1,0 +1,44 @@
+{
+ "id": "trend-kite-festival-ai-photo",
+ "type": "trend",
+ "publishAt": "2027-01-04",
+ "reviewBy": "2027-01-18",
+ "tags": [
+  "photo"
+ ],
+ "minutes": "2 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "पतंग फ़ोटो",
+  "title": "मकर संक्रांति की पतंग वाली AI फ़ोटो का ट्रेंड",
+  "hook": "छत, रंग-बिरंगी पतंगें और जाड़े की धूप। संक्रांति से पहले अपनी तस्वीर बना लें",
+  "steps": [
+   "Gemini या ChatGPT ऐप खोलें",
+   "+ दबाकर अपनी एक साफ़ फ़ोटो जोड़ें, जिसमें चेहरा सामने से दिखे",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ। लोहड़ी या पोंगल मनाते हों तो [ ] वाली लाइन अपने हिसाब से बदल लें",
+   "तस्वीर में उँगलियाँ और पतंग की डोर ध्यान से देखें, AI यहीं गड़बड़ करता है। ग़लत हो तो लिखें \"सिर्फ़ हाथ और डोर ठीक करो\"",
+   "मुफ़्त प्लान में तस्वीरों की सीमा होती है। न बने तो कुछ घंटे बाद दोबारा आज़माएँ"
+  ],
+  "prompt": "इस फ़ोटो वाले इंसान की मकर संक्रांति वाली तस्वीर बनाओ। वह दिन में घर की छत पर खड़ा होकर पतंग उड़ा रहा है और मुस्कुरा रहा है। [पीछे आसमान में बहुत सारी रंग-बिरंगी पतंगें हैं और पास में तिल के लड्डू की थाली रखी है।] रोशनी जाड़े की हल्की सुनहरी धूप जैसी हो। कपड़े सादे और त्योहार वाले हों, जैसे पीला कुर्ता। चेहरा, बाल, उम्र और त्वचा का रंग बिल्कुल फ़ोटो जैसा रहे। तस्वीर में कोई लिखावट, लोगो या दूसरा इंसान न हो।",
+  "example": "छत पर पीले कुर्ते में पतंग उड़ाते हुए आपकी तस्वीर, पीछे पतंगों से भरा आसमान, जिसे संक्रांति की बधाई के साथ भेज सकते हैं।",
+  "privacyNote": "सिर्फ़ अपनी फ़ोटो डालें, और दूसरों की फ़ोटो उनसे पूछकर। बच्चों की फ़ोटो न डालें। \"संक्रांति फ़ोटो फ़्रेम\" वाले अनजान लिंक या ऐप में फ़ोटो न डालें। तस्वीर भेजते समय बता दें कि यह AI से बनी है।"
+ },
+ "en": {
+  "label": "Kite photo",
+  "title": "The Makar Sankranti kite AI photo trend",
+  "hook": "A rooftop, bright kites and winter sun. Make your picture before Sankranti arrives",
+  "steps": [
+   "Open the Gemini or ChatGPT app",
+   "Tap + and add one clear photo of yourself, facing the camera",
+   "Paste the prompt below. If you celebrate Lohri or Pongal, change the line in [ ] to suit you",
+   "Look closely at the fingers and the kite string, where AI often slips up. If they look wrong, write \"fix only the hands and the string\"",
+   "The free plan limits how many pictures you can make. If none comes, try again after a few hours"
+  ],
+  "prompt": "Make a Makar Sankranti picture of the person in this photo. They are standing on the roof of a house in the daytime, flying a kite and smiling. [Many colourful kites fill the sky behind them, and a plate of til laddoos sits nearby.] The light is soft, golden winter sunshine. Dress them in simple festive clothes such as a yellow kurta. Keep the face, hair, age and skin tone exactly the same as in the photo. Do not add any writing, logos or other people.",
+  "example": "A picture of you on a rooftop in a yellow kurta, flying a kite under a sky full of kites, ready to send with your Sankranti wishes.",
+  "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Don't put photos into unknown \"Sankranti photo frame\" links or apps. When you share the picture, say that it was made with AI."
+ }
+}
