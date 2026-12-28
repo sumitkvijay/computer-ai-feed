@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
  "minAppVersionCode": 1,
- "generatedAt": "2026-12-21T05:20:00Z",
+ "generatedAt": "2026-12-28T03:50:52Z",
  "stories": [
-  "howto-canva-new-year-card",
-  "safety-ai-selfie-fake-loan",
-  "trend-black-white-portrait",
-  "news-chatgpt-voice-new-voices",
-  "howto-lens-copy-text",
-  "howto-family-party-games",
-  "safety-new-year-greeting-link"
+  "howto-new-year-habit-plan",
+  "safety-fake-customer-care-number",
+  "news-gemini-live-background-work",
+  "howto-delete-old-ai-chats",
+  "howto-compare-before-buying",
+  "safety-ai-photo-blackmail",
+  "trend-kite-festival-ai-photo"
  ],
- "featured": "howto-canva-new-year-card",
+ "featured": "howto-new-year-habit-plan",
  "tasks": [
   {
    "id": "writing",
@@ -163,6 +163,190 @@
   }
  ],
  "items": [
+  {
+   "id": "trend-kite-festival-ai-photo",
+   "type": "trend",
+   "publishAt": "2027-01-04",
+   "reviewBy": "2027-01-18",
+   "tags": [
+    "photo"
+   ],
+   "minutes": "2 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Kite photo",
+   "title": "The Makar Sankranti kite AI photo trend",
+   "hook": "A rooftop, bright kites and winter sun. Make your picture before Sankranti arrives",
+   "steps": [
+    "Open the Gemini or ChatGPT app",
+    "Tap + and add one clear photo of yourself, facing the camera",
+    "Paste the prompt below. If you celebrate Lohri or Pongal, change the line in [ ] to suit you",
+    "Look closely at the fingers and the kite string, where AI often slips up. If they look wrong, write \"fix only the hands and the string\"",
+    "The free plan limits how many pictures you can make. If none comes, try again after a few hours"
+   ],
+   "prompt": "Make a Makar Sankranti picture of the person in this photo. They are standing on the roof of a house in the daytime, flying a kite and smiling. [Many colourful kites fill the sky behind them, and a plate of til laddoos sits nearby.] The light is soft, golden winter sunshine. Dress them in simple festive clothes such as a yellow kurta. Keep the face, hair, age and skin tone exactly the same as in the photo. Do not add any writing, logos or other people.",
+   "example": "A picture of you on a rooftop in a yellow kurta, flying a kite under a sky full of kites, ready to send with your Sankranti wishes.",
+   "privacyNote": "Upload only your own photo, or someone else's with their permission. Don't upload children's photos. Don't put photos into unknown \"Sankranti photo frame\" links or apps. When you share the picture, say that it was made with AI."
+  },
+  {
+   "id": "safety-ai-photo-blackmail",
+   "type": "safety",
+   "publishAt": "2027-01-03",
+   "reviewBy": "2027-07-03",
+   "tags": [
+    "safety",
+    "photo"
+   ],
+   "minutes": "3 min",
+   "label": "Photo threat",
+   "title": "Threatened with a fake AI photo? Don't send money",
+   "hook": "The person making the threat is at fault, not you. Stay calm, keep proof and report it",
+   "whatsHappening": "Scammers take an ordinary photo of someone, or a screenshot from a video call, and use AI to turn it into a **fake, embarrassing picture**. Then comes the threat: \"Send money or I will send this to everyone\". In June 2026, Delhi Police arrested a man over exactly this. Police said he **posed as someone offering jobs**, got young women onto video calls and made fake pictures from screenshots of those calls. One family paid him, and he later **came back asking for more**. On 27 December the government also warned people about threats like these.",
+   "howToSpot": [
+    "A stranger offering a job or friendship pushes you to get on a video call quickly",
+    "You are sent a picture of yourself that was never taken",
+    "They want money right away and set a deadline: \"Send it within an hour\"",
+    "They tell you not to tell your family or the police"
+   ],
+   "whatToDo": [
+    "Don't send money. Paying does not end the threats, and the demands can grow",
+    "Take **screenshots** of the chat, number, profile and QR code, then block the person and **Report** them in the app",
+    "Tell an older person you trust at home straight away. If a child comes to you with this, don't scold them; stand by them",
+    "Report it on **cybercrime.gov.in**. If money has already gone, call 1930. Women can also call 181 and children 1098 for help"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-compare-before-buying",
+   "type": "howto",
+   "publishAt": "2027-01-02",
+   "reviewBy": "2027-07-02",
+   "tags": [
+    "daily-life"
+   ],
+   "minutes": "4 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Compare two",
+   "title": "Which of the two should you buy? Ask AI to compare",
+   "hook": "Mixer or mobile, see the difference in plain words instead of confusing specs",
+   "steps": [
+    "Note the full name and model number of both products from the shop or shopping app",
+    "Open Gemini or ChatGPT, paste the prompt below, and fill in both names and your needs in the [ ]",
+    "If a word is confusing, ask right there, for example \"How does a higher wattage help me?\"",
+    "AI can get model details wrong. Check the important points on the box or the company's website",
+    "Look up the price, offers, warranty and return rules yourself in the shop or app. A price from AI may be out of date"
+   ],
+   "prompt": "I want to buy one of these two: [first name and model] and [second name and model]. My needs: [family of 4, grinding chutney and masala daily]. Show the differences in a small table with only the 5 most important points. Explain every difficult word in simple English. Then tell me which one suits my needs better and why. Write \"please check\" next to anything you are not sure about.",
+   "example": "A 5-line table with one mixer on each side, and a line below it: \"If you grind masala every day, the first one suits you better, because...\""
+  },
+  {
+   "id": "howto-delete-old-ai-chats",
+   "type": "howto",
+   "publishAt": "2027-01-01",
+   "reviewBy": "2027-07-01",
+   "tags": [
+    "safety",
+    "daily-life"
+   ],
+   "minutes": "4 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt"
+   ],
+   "label": "Clear chats",
+   "title": "Clear your old Gemini and ChatGPT chats",
+   "hook": "A year of questions to AI is still sitting there. Start the new year with a tidy-up",
+   "steps": [
+    "**Gemini:** open Menu in the app, tap your profile picture or initial and choose **Gemini History**",
+    "Tap the delete option next to any one item. To remove everything, tap **Delete** and choose **All time**",
+    "**ChatGPT:** open the list on the left, press and hold a chat's name and choose **Delete**",
+    "A deleted chat cannot be brought back. If something in it is useful, copy it somewhere else first",
+    "Next time you want to ask something private, choose **Temporary chat**. It is not added to your list of chats",
+    "Finally, ask the question below to see what the AI remembers about you"
+   ],
+   "prompt": "What do you know about me? Make a short list, in simple English, of everything you have remembered. For each point, tell me what I need to do to delete it. If you have not remembered anything, say so clearly. Do not guess.",
+   "example": "A list such as \"You like answers in Hindi; your daughter is in Class 6\". You can then remove anything you don't want kept.",
+   "privacyNote": "A chat leaves your list at once, but clearing it fully from the company's computers takes time. ChatGPT says up to 30 days, and some data can be kept longer in certain cases. So never give AI your Aadhaar, PAN, bank or OTP details in the first place."
+  },
+  {
+   "id": "news-gemini-live-background-work",
+   "type": "news",
+   "publishAt": "2026-12-31",
+   "reviewBy": "2027-01-14",
+   "tags": [
+    "news"
+   ],
+   "toolIds": [
+    "gemini"
+   ],
+   "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "label": "Live update",
+   "title": "Gemini Live now finishes jobs after you lock your phone",
+   "hook": "Say what you need, then end the chat. You get a notification when the work is done",
+   "body": "On 14 December 2026, Google began rolling out a big update to **Gemini Live**, the part of Gemini you talk to aloud, like a phone call. You can now ask for several things in one conversation, such as \"compare two good fridges and write it down, and draft an email too\". Gemini keeps working **even after you end the chat or lock your phone**, and sends a notification when it is done. Google says the update is **free** on Android and works in more than 70 languages and dialects. It is for people aged 18 and over. To try it, open the Gemini app and tap the **Live** button.",
+   "whyItMatters": "If typing is hard for you, you can now get longer jobs done by speaking. Jobs that use Gmail, Calendar or Docs need those apps connected to Gemini; if you don't need that, don't connect them. Google says Gemini will ask you before it sends an email. Still, read it yourself before you say yes, because AI makes mistakes. Some features may need a paid plan. The update is arriving gradually, so if you don't see it, update the app from the Play Store. Don't say an OTP, bank details or Aadhaar details aloud to it.",
+   "sourceName": "Google"
+  },
+  {
+   "id": "safety-fake-customer-care-number",
+   "type": "safety",
+   "publishAt": "2026-12-30",
+   "reviewBy": "2027-06-30",
+   "tags": [
+    "safety"
+   ],
+   "minutes": "2 min",
+   "label": "Fake helpline",
+   "title": "Don't just search for a customer care number and call it",
+   "hook": "The number in your search may be a scammer's. The government warned again on 27 December",
+   "whatsHappening": "A refund is stuck or a parcel is late, so you quickly look up the customer care number online. Scammers count on that. They put **their own number under a company's name** on websites, social media and search listings. On 27 December 2026 the government (the IT ministry, MeitY) also warned that people looking up a contact number may reach a fraudster instead. **A number given by AI can be wrong too**, because AI builds its answers from what is written on the internet. And since you are the one who made the call, you are less likely to be suspicious.",
+   "howToSpot": [
+    "The number came from an unknown website, a social media comment or an AI answer, not from the company's app",
+    "The person on the phone asks for an OTP, UPI PIN, card number or CVV",
+    "You are told to install a screen-sharing app or open a file sent on WhatsApp so they can \"help\"",
+    "To \"get your refund\" you must first send a little money, scan a QR code or enter your PIN"
+   ],
+   "whatToDo": [
+    "Take the number only from **Help in the company's own app**, from your bill or from the back of your bank card",
+    "If AI or a search gave you the number, match it with the company's app or real website before you call",
+    "Hang up the moment they ask for an OTP or PIN. You never need to enter a UPI PIN to **receive** money",
+    "If money has gone, call 1930 at once and tell your bank. Keep the number and screenshots safe"
+   ],
+   "helpline": "1930 / cybercrime.gov.in"
+  },
+  {
+   "id": "howto-new-year-habit-plan",
+   "type": "howto",
+   "publishAt": "2026-12-29",
+   "reviewBy": "2027-06-29",
+   "tags": [
+    "daily-life"
+   ],
+   "minutes": "5 min",
+   "toolIds": [
+    "gemini",
+    "chatgpt",
+    "meta-ai"
+   ],
+   "label": "New habit",
+   "title": "Pick one New Year habit and get a 4-week plan from AI",
+   "hook": "Do your resolutions fade by mid-January? Start with just 10 minutes a day this time",
+   "steps": [
+    "Think of just **one** habit, such as reading daily, learning to type or writing down household spending",
+    "Open Gemini, ChatGPT or Meta AI in WhatsApp",
+    "Paste the prompt below and fill in your habit and your free time in the [ ]",
+    "If the plan feels heavy, write \"make this easier\". If the timing doesn't work, say when you are actually free",
+    "Copy the plan onto paper, put it where you will see it every day, and tick off each day",
+    "At the end of the week, tell the AI how many days you managed and ask it to adjust the next week to match"
+   ],
+   "prompt": "I want to build this habit in the new year: [reading a book daily]. I have about [10] minutes a day at [9 pm]. Make me an easy 4-week plan. Keep the first week very light, then build up little by little. For each week, write one line on what to do daily. Also tell me what to do the day after I miss a day. Use simple English and skip the lecture.",
+   "example": "A short plan you can keep up, such as \"Week 1: just 2 pages at 9 pm each night. If you miss a day, read 2 pages the next day, not 4\"."
+  },
   {
    "id": "safety-new-year-greeting-link",
    "type": "safety",
@@ -1646,33 +1830,6 @@
     "If you are cheated, call 1930 at once or report on cybercrime.gov.in"
    ],
    "helpline": "1930 / cybercrime.gov.in"
-  },
-  {
-   "id": "trend-80s-ai-photo",
-   "type": "trend",
-   "publishAt": "2026-10-28",
-   "reviewBy": "2026-11-25",
-   "tags": [
-    "photo"
-   ],
-   "minutes": "2 min",
-   "toolIds": [
-    "chatgpt",
-    "gemini"
-   ],
-   "label": "80s photo",
-   "title": "The viral \"1980s\" AI photo trend",
-   "hook": "Big hair, old-time clothes, a film look. Everyone is making one",
-   "steps": [
-    "Open the ChatGPT or Gemini app",
-    "Tap + and add one clear selfie",
-    "Paste the prompt below",
-    "Not right? Write \"keep the clothes simpler\"",
-    "Read the care points in the next safety item before you post. The free plan has a daily limit"
-   ],
-   "prompt": "Turn this selfie into an old photo from the 1980s: big curly hair, clothes of that time, studio lighting and light grainy film texture. Keep my face the same. Keep the background simple.",
-   "example": "Your own face, but as if it were taken in a photo studio 40 years ago.",
-   "privacyNote": "Upload only your own selfie, or someone else's with their permission. Don't upload children's photos. Delhi Police warned against unknown \"AI filter\" links around this trend: use only well-known apps like ChatGPT or Gemini."
   },
   {
    "id": "howto-google-photos-help-me-edit",
