@@ -1,0 +1,45 @@
+{
+ "id": "howto-new-year-habit-plan",
+ "type": "howto",
+ "publishAt": "2026-12-29",
+ "reviewBy": "2027-06-29",
+ "tags": [
+  "daily-life"
+ ],
+ "minutes": "5 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt",
+  "meta-ai"
+ ],
+ "hi": {
+  "label": "नई आदत",
+  "title": "नए साल की एक आदत चुनें, AI से 4 हफ़्ते का प्लान बनवाएँ",
+  "hook": "हर साल का इरादा जनवरी में ही टूट जाता है? इस बार रोज़ बस 10 मिनट से शुरू करें",
+  "steps": [
+   "सिर्फ़ **एक** आदत सोचें, जैसे रोज़ किताब पढ़ना, टाइपिंग सीखना या घर का हिसाब लिखना",
+   "Gemini, ChatGPT या WhatsApp में Meta AI खोलें",
+   "नीचे वाला प्रॉम्प्ट चिपकाएँ और [ ] में अपनी आदत और ख़ाली समय भरें",
+   "प्लान भारी लगे तो लिखें \"इसे और आसान कर दो\"। समय न बैठे तो बताएँ कि आपको कब फ़ुर्सत मिलती है",
+   "प्लान को काग़ज़ पर लिखकर ऐसी जगह लगाएँ जहाँ रोज़ नज़र पड़े, और हर दिन के आगे निशान लगाते जाएँ",
+   "हफ़्ते के आख़िर में AI को बताएँ कि कितने दिन हो पाया, और अगले हफ़्ते का प्लान उसी हिसाब से बदलवा लें"
+  ],
+  "prompt": "नए साल में मुझे यह आदत डालनी है: [रोज़ किताब पढ़ना]। मेरे पास रोज़ [रात 9 बजे] करीब [10] मिनट होते हैं। मेरे लिए 4 हफ़्ते का आसान प्लान बनाओ। पहला हफ़्ता बहुत हल्का रखो और फिर थोड़ा-थोड़ा बढ़ाओ। हर हफ़्ते के लिए एक लाइन में लिखो कि रोज़ क्या करना है। यह भी बताओ कि जिस दिन छूट जाए, उसके अगले दिन क्या करूँ। सरल हिंदी में लिखो, लंबा भाषण मत दो।",
+  "example": "\"पहला हफ़्ता: रोज़ रात 9 बजे सिर्फ़ 2 पन्ने। छूट जाए तो अगले दिन बस 2 पन्ने ही पढ़ें, दुगना नहीं\" जैसा छोटा, निभाने लायक़ प्लान।"
+ },
+ "en": {
+  "label": "New habit",
+  "title": "Pick one New Year habit and get a 4-week plan from AI",
+  "hook": "Do your resolutions fade by mid-January? Start with just 10 minutes a day this time",
+  "steps": [
+   "Think of just **one** habit, such as reading daily, learning to type or writing down household spending",
+   "Open Gemini, ChatGPT or Meta AI in WhatsApp",
+   "Paste the prompt below and fill in your habit and your free time in the [ ]",
+   "If the plan feels heavy, write \"make this easier\". If the timing doesn't work, say when you are actually free",
+   "Copy the plan onto paper, put it where you will see it every day, and tick off each day",
+   "At the end of the week, tell the AI how many days you managed and ask it to adjust the next week to match"
+  ],
+  "prompt": "I want to build this habit in the new year: [reading a book daily]. I have about [10] minutes a day at [9 pm]. Make me an easy 4-week plan. Keep the first week very light, then build up little by little. For each week, write one line on what to do daily. Also tell me what to do the day after I miss a day. Use simple English and skip the lecture.",
+  "example": "A short plan you can keep up, such as \"Week 1: just 2 pages at 9 pm each night. If you miss a day, read 2 pages the next day, not 4\"."
+ }
+}

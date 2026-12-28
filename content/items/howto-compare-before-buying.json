@@ -1,0 +1,42 @@
+{
+ "id": "howto-compare-before-buying",
+ "type": "howto",
+ "publishAt": "2027-01-02",
+ "reviewBy": "2027-07-02",
+ "tags": [
+  "daily-life"
+ ],
+ "minutes": "4 min",
+ "toolIds": [
+  "gemini",
+  "chatgpt"
+ ],
+ "hi": {
+  "label": "तुलना करें",
+  "title": "दो चीज़ों में से कौन-सी ख़रीदें? AI से तुलना करवाएँ",
+  "hook": "मिक्सर हो या मोबाइल, मुश्किल शब्दों की जगह सीधी भाषा में फ़र्क़ समझिए",
+  "steps": [
+   "दोनों चीज़ों का पूरा नाम और मॉडल नंबर दुकान या शॉपिंग ऐप से देखकर लिख लें",
+   "Gemini या ChatGPT खोलें, नीचे वाला प्रॉम्प्ट चिपकाएँ और [ ] में दोनों नाम और अपनी ज़रूरत भरें",
+   "कोई शब्द समझ न आए तो वहीं पूछें, जैसे \"वॉट ज़्यादा होने से मुझे क्या फ़ायदा होगा?\"",
+   "AI मॉडल की जानकारी में ग़लती कर सकता है। ज़रूरी बातें डिब्बे पर या कंपनी की वेबसाइट पर मिला लें",
+   "दाम, ऑफ़र, वारंटी और वापसी के नियम ख़ुद दुकान या ऐप पर देखें। AI का बताया दाम पुराना हो सकता है"
+  ],
+  "prompt": "मुझे इन दोनों में से एक चीज़ लेनी है: [पहला नाम और मॉडल] और [दूसरा नाम और मॉडल]। मेरी ज़रूरत: [4 लोगों का परिवार, रोज़ चटनी और मसाला पीसना]। दोनों का फ़र्क़ एक छोटी टेबल में बताओ, सिर्फ़ 5 सबसे ज़रूरी बातें। हर मुश्किल शब्द का मतलब आसान हिंदी में लिखो। फिर बताओ कि मेरी ज़रूरत के लिए कौन-सी ठीक रहेगी और क्यों। जो जानकारी पक्की न हो, उसके आगे \"जाँच लें\" लिखो।",
+  "example": "5 लाइन की टेबल, जिसमें एक तरफ़ पहला मिक्सर और दूसरी तरफ़ दूसरा, और नीचे एक लाइन: \"रोज़ मसाला पीसना है, तो पहला ज़्यादा ठीक रहेगा, क्योंकि...\""
+ },
+ "en": {
+  "label": "Compare two",
+  "title": "Which of the two should you buy? Ask AI to compare",
+  "hook": "Mixer or mobile, see the difference in plain words instead of confusing specs",
+  "steps": [
+   "Note the full name and model number of both products from the shop or shopping app",
+   "Open Gemini or ChatGPT, paste the prompt below, and fill in both names and your needs in the [ ]",
+   "If a word is confusing, ask right there, for example \"How does a higher wattage help me?\"",
+   "AI can get model details wrong. Check the important points on the box or the company's website",
+   "Look up the price, offers, warranty and return rules yourself in the shop or app. A price from AI may be out of date"
+  ],
+  "prompt": "I want to buy one of these two: [first name and model] and [second name and model]. My needs: [family of 4, grinding chutney and masala daily]. Show the differences in a small table with only the 5 most important points. Explain every difficult word in simple English. Then tell me which one suits my needs better and why. Write \"please check\" next to anything you are not sure about.",
+  "example": "A 5-line table with one mixer on each side, and a line below it: \"If you grind masala every day, the first one suits you better, because...\""
+ }
+}
